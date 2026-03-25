@@ -1,0 +1,3387 @@
+{
+  "total_terms": 6329,
+  "suspicious_terms": [
+    {
+      "index": 19,
+      "chinese": "上级工会",
+      "japanese": "",
+      "english": "上級工会",
+      "context": "必须报上一级工会批准",
+      "japanese_context": "",
+      "english_context": "上級工会に報告して許可を仰がなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "工会法 (LaborLaw, 2001)",
+      "severity": "low"
+    },
+    {
+      "index": 52,
+      "chinese": "不可抗力",
+      "japanese": "",
+      "english": "不可抗力",
+      "context": "如果由于遭遇不能抗拒的灾祸缴纳确实有困难的，可以酌情减少或者免除。",
+      "japanese_context": "",
+      "english_context": "不可抗力の災害に遭ったため納付するのが困難であると確実に見込まれるときは,情状を酌量して減額し,又は...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 110,
+      "chinese": "专利出愿权",
+      "japanese": "",
+      "english": "専利出願権",
+      "context": "职务发明创造申请专利的权利属于该单位，申请被批准后，该单位为专利权人。",
+      "japanese_context": "",
+      "english_context": "職務発明創造の専利出願権は当該単位に帰属し、出願が認可された場合は当該単位が専利権者となる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "专利法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 137,
+      "chinese": "专利申请的权利",
+      "japanese": "",
+      "english": "専利出願権",
+      "context": "申请专利的权利属于完成或者共同完成的单位或者个人；",
+      "japanese_context": "",
+      "english_context": "専利出願権は完成した単位又は個人、あるいは共同で完成した単位又は個人に帰属する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "专利法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 160,
+      "chinese": "世代",
+      "japanese": "",
+      "english": "世代",
+      "context": "辈份不同的，推定长辈先死亡；辈份相同的，推定同时死亡，相互不发生继承。",
+      "japanese_context": "",
+      "english_context": "いずれにも他の相続人があり、世代が異なるものについては、上の世代の者が先に死亡したものと推定する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 191,
+      "chinese": "个人信息",
+      "japanese": "",
+      "english": "国民の個人情報",
+      "context": "出售或者非法提供给他人，情节严重的，处三年以下有期徒刑或者拘役。",
+      "japanese_context": "",
+      "english_context": "当該組織体が職務を執行する際又はサービスを提供する際に得た国民の個人情報を他人に売買し又は不法に提供...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 214,
+      "chinese": "个人同意",
+      "japanese": "",
+      "english": "個人の同意",
+      "context": "取得个人的同意",
+      "japanese_context": "",
+      "english_context": "一個人の同意を得ている場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 218,
+      "chinese": "个人权益",
+      "japanese": "",
+      "english": "個人権益",
+      "context": "国家保护个人、组织与数据有关的权益",
+      "japanese_context": "",
+      "english_context": "国家はデータに関連する、個人、組織の権益を保護し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "数据安全法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 222,
+      "chinese": "个人的权利",
+      "japanese": "",
+      "english": "個人権利",
+      "context": "个人在个人信息处理活动中的权利",
+      "japanese_context": "",
+      "english_context": "個人情報取扱活動における個人の権利",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 242,
+      "chinese": "中华人民共和国专利法",
+      "japanese": "",
+      "english": "中華人民共和国専利法",
+      "context": "（１９８４年３月１２日第６期全国人民代表大会常務委員会第４次会議で採択、１９９２年９月４日第７期全国人民代表大会常務委員会第２７次会議「『中華人民共和国専利法』の改正に関する決定」に基づき第１次改正）",
+      "japanese_context": "",
+      "english_context": "（１９８４年３月１２日第６期全国人民代表大会常務委員会第４次会議で採択、１９９２年９月４日第７期全国...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "专利法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 326,
+      "chinese": "主体工程",
+      "japanese": "",
+      "english": "主体工事",
+      "context": "安全设施投资应当纳入建设项目概算",
+      "japanese_context": "",
+      "english_context": "安全施設投資は、これらを建設プロジェクト予算に組み入れなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "安全生产法 (SafetyLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 338,
+      "chinese": "主席责任制",
+      "japanese": "",
+      "english": "主席責任制",
+      "context": "中央军事委员会实行主席负责制。",
+      "japanese_context": "",
+      "english_context": "中央軍事委員会は、主席責任制を実施する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 350,
+      "chinese": "主管部门",
+      "japanese": "",
+      "english": "管轄部門",
+      "context": "收到投诉、举报的部门应当及时依法处理",
+      "japanese_context": "",
+      "english_context": "苦情、告発を受けた部門は適時に法律に従って処理しなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "数据安全法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 396,
+      "chinese": "争议解决",
+      "japanese": "",
+      "english": "紛争解決",
+      "context": "居住权合同一般包括下列条款：（一）当事人的姓名或者名称和住所；（二）住宅的位置；（三）居住的条件和要求；（四）居住权期限；（五）解决争议的方法。",
+      "japanese_context": "",
+      "english_context": "居住権契約は、一般的に、次に掲げる内容を含む。一当事者の氏名又は名称及びその住所二目的住宅の位置 三...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 415,
+      "chinese": "二次污染",
+      "japanese": "",
+      "english": "二次汚染",
+      "context": "防止产生再次污染",
+      "japanese_context": "",
+      "english_context": "二次汚染を防止しなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "循环经济促进法 (EnvironmentalLaw, 2008)",
+      "severity": "low"
+    },
+    {
+      "index": 431,
+      "chinese": "交付地点",
+      "japanese": "",
+      "english": "引渡し場所",
+      "context": "出卖人应当按照约定的地点交付标的物。",
+      "japanese_context": "",
+      "english_context": "売主は、約定した場所で目的物を引き渡さなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 472,
+      "chinese": "人员裁减",
+      "japanese": "",
+      "english": "⼈員削減",
+      "context": "确需裁减人员的",
+      "japanese_context": "",
+      "english_context": "確実に⼈員削減を必要とする時は",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "劳动法 (LaborLaw, 1995)",
+      "severity": "low"
+    },
+    {
+      "index": 521,
+      "chinese": "仓储物",
+      "japanese": "",
+      "english": "寄託物",
+      "context": "仓单包括下列事项：（一）存货人的姓名或者名称和住所；",
+      "japanese_context": "",
+      "english_context": "倉荷証券は次に掲げる事項を含むものとする。一寄託者の氏名又は名称及びその住所",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 528,
+      "chinese": "代位权",
+      "japanese": "",
+      "english": "代位権",
+      "context": "债权人可以向人民法院请求以自己的名义代位行使债务人对相对人的权利",
+      "japanese_context": "",
+      "english_context": "債権者は自己の名義で債務者の相手方に対する権利を代位行使することを人民法院に請求することができる",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 589,
+      "chinese": "企业事业单位",
+      "japanese": "",
+      "english": "企・事業体",
+      "context": "建立工会组织的企业、事业单位",
+      "japanese_context": "",
+      "english_context": "工会組織を打ち立てた企・事業体",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "工会法 (LaborLaw, 2001)",
+      "severity": "low"
+    },
+    {
+      "index": 649,
+      "chinese": "伪造居民身份证",
+      "japanese": "",
+      "english": "住民身分証明書偽造者",
+      "context": "伪造、变造居民身份证的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利；情节严重的，处三年以上七年以下有期徒刑。",
+      "japanese_context": "",
+      "english_context": "住民身分証明証を偽造し又は変造した者は,3年以下の有期懲役,拘役，管制又は政治的権利の剝奪に処する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 671,
+      "chinese": "作废",
+      "japanese": "",
+      "english": "無効",
+      "context": "决定机关应当及时撤销不准出境、入境决定，并通知出入境边防检查机关",
+      "japanese_context": "",
+      "english_context": "偽され、変され、騙取られ、若しくは証書発行機関から無効を宣言された出入国証書は、無効である",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 694,
+      "chinese": "供电方式",
+      "japanese": "",
+      "english": "電気供給方式",
+      "context": "供用电合同的内容一般包括供电的方式、质量、时间，用电容量、地址、性质，计量方式，电价、电费的结算方式，供用电设施的维护责任等条款。",
+      "japanese_context": "",
+      "english_context": "電気供給契約の内容は、一般的に、電気供給方式、品質、時間、電気使用容量、場所、性質、計量方法、電気料...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 724,
+      "chinese": "依照本节第XX条的规定定罪处罚",
+      "japanese": "",
+      "english": "本節第XX条の規定により罪を認定し、処罰する",
+      "context": "生产、销售本节第141条至第148条所列产品，不构成各该条规定的犯罪，但是销售金额在五万元以上的，依照本节第140条的规定定罪处罚。",
+      "japanese_context": "",
+      "english_context": "本節第141条ないし第148条に規定する製品を生産又は販売した者が，各本条に規定する罪に該当しなくて...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 749,
+      "chinese": "侵权",
+      "japanese": "",
+      "english": "侵害",
+      "context": "侵犯其权利、妨碍其实现权利的行为",
+      "japanese_context": "",
+      "english_context": "著作権又は著作隣接権にかかる侵害に対して",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "著作权法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 794,
+      "chinese": "保护义务",
+      "japanese": "",
+      "english": "保護義務",
+      "context": "父母有教育、保护未成年子女的权利和义务。",
+      "japanese_context": "",
+      "english_context": "父母は、未成年の子の教育及び保護をする権利及び義務を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 800,
+      "chinese": "保护权",
+      "japanese": "",
+      "english": "保護権",
+      "context": "夫妻双方平等享有对未成年子女抚养、教育和保护的权利",
+      "japanese_context": "",
+      "english_context": "夫婦双方は、未成年の子に対し扶養、教育及び保護をする権利を平等に有し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 816,
+      "chinese": "保管方法",
+      "japanese": "",
+      "english": "保管方法",
+      "context": "当事人可以约定保管场所或者方法",
+      "japanese_context": "",
+      "english_context": "当事者は、保管の場所又は方法を約定することができる",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 909,
+      "chinese": "债权的譲渡",
+      "japanese": "",
+      "english": "債権譲渡",
+      "context": "本章に定めのないものについては，本編第6章債権の譲渡に関係する規定を適用する。",
+      "japanese_context": "",
+      "english_context": "本章に規定がない場合は，本編第6章債権譲渡の関連規定を適用する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 921,
+      "chinese": "假种子",
+      "japanese": "",
+      "english": "偽種子",
+      "context": "禁止生产经营假、劣种子。",
+      "japanese_context": "",
+      "english_context": "偽種子又は劣等種子の生産、販売を禁止する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "种子法 (AgriculturalLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 933,
+      "chinese": "停留居留登记",
+      "japanese": "",
+      "english": "滞在若しくは在留登記",
+      "context": "为其办理停留或者居留登记",
+      "japanese_context": "",
+      "english_context": "その滞在若しくは在留登記手続きをしなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 935,
+      "chinese": "健全发展",
+      "japanese": "",
+      "english": "健全発展",
+      "context": "促进行业健康发展。",
+      "japanese_context": "",
+      "english_context": "業界の健全な発展を促進する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "数据安全法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 939,
+      "chinese": "偷越国（边）境",
+      "japanese": "",
+      "english": "密航",
+      "context": "对明知是企图偷越国（边）境的人员",
+      "japanese_context": "",
+      "english_context": "密航を企てる者であることを知りながら",
+      "flags": [
+        "inconsistent_translation_length"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 965,
+      "chinese": "免除责任",
+      "japanese": "",
+      "english": "責任免除",
+      "context": "当事人约定减轻或者免除出卖人对标的物瑕疵承担的责任",
+      "japanese_context": "",
+      "english_context": "責任の軽減又は免除を約定したときでも",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1048,
+      "chinese": "公正竞争审查",
+      "japanese": "",
+      "english": "公正競争審査",
+      "context": "应当进行公平竞争审查。",
+      "japanese_context": "",
+      "english_context": "公正な競争審査を実施しなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反垄断法 (CompetitionLaw, 2022)",
+      "severity": "low"
+    },
+    {
+      "index": 1083,
+      "chinese": "共用部分",
+      "japanese": "",
+      "english": "共用部分",
+      "context": "依法改变共有部分用途的",
+      "japanese_context": "",
+      "english_context": "法に基づき共用部分の用途を改変するときは",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1107,
+      "chinese": "养子縁組",
+      "japanese": "",
+      "english": "養子縁組",
+      "context": "被他人依法收养的",
+      "japanese_context": "",
+      "english_context": "法に基づいて他人と養子縁組をした場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1121,
+      "chinese": "再审查",
+      "japanese": "",
+      "english": "再審査",
+      "context": "对其制定的标准进行复审。",
+      "japanese_context": "",
+      "english_context": "それらが制定した標準について再審査を行わなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "标准化法 (StandardizationLaw, 2017)",
+      "severity": "low"
+    },
+    {
+      "index": 1124,
+      "chinese": "再犯罪",
+      "japanese": "",
+      "english": "再び罪を犯す",
+      "context": "被判刑的犯罪分子又犯罪的，应当对新犯的罪作出判决。",
+      "japanese_context": "",
+      "english_context": "その犯罪者が再び罪を犯したときは，新たな犯罪につき判決を下し。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1144,
+      "chinese": "农业农村主管部门",
+      "japanese": "",
+      "english": "農業農村主管部門",
+      "context": "农业农村、林业草原主管部门及其工作人员，不得参与和从事种子生产经营活动",
+      "japanese_context": "",
+      "english_context": "農業農村、林業草原主管部門及びその職員は",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "种子法 (AgriculturalLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1179,
+      "chinese": "减刑裁定",
+      "japanese": "",
+      "english": "減刑裁定",
+      "context": "从裁定减刑之日起计算。",
+      "japanese_context": "",
+      "english_context": "その刑期を減刑裁定の日から起算する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1186,
+      "chinese": "减轻责任",
+      "japanese": "",
+      "english": "減軽",
+      "context": "可以减轻侵权人的责任。",
+      "japanese_context": "",
+      "english_context": "権利侵害者の責任を減軽することができる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1190,
+      "chinese": "出入境",
+      "japanese": "",
+      "english": "出入国",
+      "context": "出境入境的船舶、航空器不得驶入对外开放口岸以外地区。",
+      "japanese_context": "",
+      "english_context": "出入国する船舶及び航空機は、対外的に開放された出入国地点以外の地区に進入してはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 1224,
+      "chinese": "出版自由",
+      "japanese": "",
+      "english": "出版自由",
+      "context": "有言论、出版、集会、结社、游行、示威的自由。",
+      "japanese_context": "",
+      "english_context": "言論、出版、集会、結社、行進及び示威の自由を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 1254,
+      "chinese": "刑事处罚",
+      "japanese": "",
+      "english": "刑",
+      "context": "依法受过刑事处罚的人，在入伍、就业的时候，应当如实向有关单位报告自己曾受过刑事处罚，不得隐瞒。",
+      "japanese_context": "",
+      "english_context": "法により刑に処せられた者は,軍隊に入り又は就職をする場合において，関係する組織体に自己の前科をありの...",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1269,
+      "chinese": "刑罚",
+      "japanese": "",
+      "english": "刑",
+      "context": "刑罚的轻重，应当与犯罪分子所犯罪行和承担的刑事责任相适应。",
+      "japanese_context": "",
+      "english_context": "刑の軽重は,犯罪者が犯した罪及びその負うべき刑事責任と相応しなければならない。",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1320,
+      "chinese": "剥夺人身自由",
+      "japanese": "",
+      "english": "身体自由剥奪",
+      "context": "以其他方法非法剥夺他人人身自由的",
+      "japanese_context": "",
+      "english_context": "人の身体の自由を剥奪した者は",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1437,
+      "chinese": "包办婚姻",
+      "japanese": "",
+      "english": "包弁婚姻",
+      "context": "禁止包办、买卖婚姻和其他干涉婚姻自由的行为。",
+      "japanese_context": "",
+      "english_context": "包弁婚姻(婚姻の男女双方の意思を問わずに、父母を中心とする第三者により強制的に取り決めた婚姻関係)、...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1455,
+      "chinese": "医疗广告",
+      "japanese": "",
+      "english": "医療広告",
+      "context": "在医疗、药品、医疗器械广告中作推荐、证明的",
+      "japanese_context": "",
+      "english_context": "医療、医薬品、医療機器の広告において推奨、証明を行った場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "广告法 (AdvertisingLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1491,
+      "chinese": "单位犯本节第XX条至第XX条规定之罪",
+      "japanese": "",
+      "english": "組織体第XX条ないし第XX条罪犯したときは",
+      "context": "单位犯本节第140条至第148条规定之罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照各该条的规定处罚。",
+      "japanese_context": "",
+      "english_context": "組織体が本節第140条ないし第148条の罪を犯したときは,組織体に対して罰金を科するほか，その直接責...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1539,
+      "chinese": "原状回恢复",
+      "japanese": "",
+      "english": "原状回復",
+      "context": "出租人可以请求承租人恢复原状或者赔偿损失。",
+      "japanese_context": "",
+      "english_context": "賃貸人は、賃借人に原状回復又は損失の賠償を請求することができる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1627,
+      "chinese": "取消永久居留资格",
+      "japanese": "",
+      "english": "永久在留資格取消",
+      "context": "外国人有下列情形之一的，由公安部决定取消其在中国境内永久居留资格:",
+      "japanese_context": "",
+      "english_context": "外国人に以下の事由の一つがある場合、公安部はその中国国内での永久在留資格を取消すことができる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 1628,
+      "chinese": "取消资格",
+      "japanese": "",
+      "english": "資格取消",
+      "context": "文化主管部门可以取消其代表性传承人资格，重新认定该项目的代表性传承人；",
+      "japanese_context": "",
+      "english_context": "文化主管部門はその代表的伝承人の資格を取消し、当該項目の代表的伝承人を改めて認定することができる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "非物质文化遗产法 (CulturalHeritageLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1668,
+      "chinese": "可再生能源发电企业",
+      "japanese": "",
+      "english": "再生可能エネルギー発電企業",
+      "context": "与按照可再生能源开发利用规划建设，依法取得行政许可...",
+      "japanese_context": "",
+      "english_context": "法により⾏政許可を取得するか⼜は報告・送付届出済みである再⽣可能エネルギー発電企業...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "可再生能源法 (EnvironmentalLaw, 2009)",
+      "severity": "low"
+    },
+    {
+      "index": 1742,
+      "chinese": "合同评议工作",
+      "japanese": "",
+      "english": "合同評定業務",
+      "context": "开展对以财政性资金为主购置的大型科学仪器、设备的联合评议工作。",
+      "japanese_context": "",
+      "english_context": "財政資金を主要な資金として購入する大型科学機器及び設備に対する合同評定業務を行う。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "科学技术进步法 (TechnologyLaw, 2007)",
+      "severity": "low"
+    },
+    {
+      "index": 1754,
+      "chinese": "合法权利",
+      "japanese": "",
+      "english": "合法的権利",
+      "context": "国家保护个体经济、私营经济等非公有制经济的合法的权利和利益。",
+      "japanese_context": "",
+      "english_context": "国家は、個人経済、私営経済などの非公有制経済の合法的権利および利益を保護する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 1755,
+      "chinese": "合法权利和利益",
+      "japanese": "",
+      "english": "適法権利及び利益",
+      "context": "它们的合法的权利和利益受中华人民共和国法律的保护",
+      "japanese_context": "",
+      "english_context": "その適法な権利及び利益は、中華人民共和国の法律の保護を受ける",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 1759,
+      "chinese": "合法私有财产",
+      "japanese": "",
+      "english": "合法的私有財産",
+      "context": "公民的合法的私有财产不受侵犯。",
+      "japanese_context": "",
+      "english_context": "公民の合法的私有財産は侵されない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 1762,
+      "chinese": "合法自由和权利",
+      "japanese": "",
+      "english": "適法自由及び権利",
+      "context": "不得损害国家的、社会的、集体的利益和其他公民的合法的自由和权利。",
+      "japanese_context": "",
+      "english_context": "国家、社会及び集団の利益並びに他の公民の適法な自由及び権利を損なってはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 1767,
+      "chinese": "合理使用费",
+      "japanese": "",
+      "english": "合理的使用料",
+      "context": "取得实施强制许可的单位或者个人应当付给专利权人合理的使用费，或者依照中华人民共和国参加的有关国际条约的规定处理使用费问题。",
+      "japanese_context": "",
+      "english_context": "強制実施許諾を取得した単位又は個人は、専利権者に合理的な使用料を支払わなければならず、あるいは中華人...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "专利法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 1784,
+      "chinese": "合理范围",
+      "japanese": "",
+      "english": "合理的範囲",
+      "context": "个人信息处理者可以在合理的范围内处理个人自行公开或者其他已经合法公开的个人信息；个人明确拒绝的除外。",
+      "japanese_context": "",
+      "english_context": "個人情報取扱者は、個人が明確に拒否する場合を除き、合理的な範囲内に、個人が自ら公開し、又はその他すで...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1787,
+      "chinese": "合理要约",
+      "japanese": "",
+      "english": "合理的申込み",
+      "context": "应当及时发出合理的要约。",
+      "japanese_context": "",
+      "english_context": "遅滞なく合理的な申込みを発しなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1790,
+      "chinese": "合理运行和管理费用",
+      "japanese": "",
+      "english": "合理的運行及び管理費用",
+      "context": "其合理的运行和管理费用超出销售电价的部分",
+      "japanese_context": "",
+      "english_context": "その合理的な運⾏及び管理費⽤が販売電気価格を超過する部分については",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "可再生能源法 (EnvironmentalLaw, 2009)",
+      "severity": "low"
+    },
+    {
+      "index": 1791,
+      "chinese": "合理预防",
+      "japanese": "",
+      "english": "合理的予防",
+      "context": "机关、企业、学校等单位应当采取合理的预防、受理投诉、调查处置等措施。",
+      "japanese_context": "",
+      "english_context": "政府機関、企業、学校等の組織は、合理的な予防、告発の受理、調査処理等の措置を取り入れ、",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1823,
+      "chinese": "周岁",
+      "japanese": "",
+      "english": "歳",
+      "context": "男不得早于二十二周岁，女不得早于二十周岁",
+      "japanese_context": "",
+      "english_context": "満22歳より、満20歳より",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1853,
+      "chinese": "商品检验机构",
+      "japanese": "",
+      "english": "商品検査機関",
+      "context": "必须经商检机构检验的进口商品",
+      "japanese_context": "",
+      "english_context": "商品検査機関による検査を受けるべき輸入商品",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 1854,
+      "chinese": "商品销售",
+      "japanese": "",
+      "english": "商品販売",
+      "context": "通过互联网等信息网络销售商品或者提供服务的经营活动。",
+      "japanese_context": "",
+      "english_context": "インターネット等の情報ネットワークを通じて商品販売やサービス提供を行う経営活動を指す。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "电子商务法 (ECommerceLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 1896,
+      "chinese": "国家",
+      "japanese": "",
+      "english": "国",
+      "context": "国家给予妥善安置",
+      "japanese_context": "",
+      "english_context": "国は、適切な所属先を手配する",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 1911,
+      "chinese": "国家安全事项",
+      "japanese": "",
+      "english": "国家安全保障",
+      "context": "对于涉嫌危害国家安全犯罪、恐怖活动犯罪，在住处执行可能有碍侦查的，经上一级海警机构批准，也可以在指定的居所执行。",
+      "japanese_context": "",
+      "english_context": "国家安全保障に対する犯罪、テロ活動犯罪の疑いがある場合、住居での執行は調査を妨害する可能性がある場合...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 1917,
+      "chinese": "国家安全罪",
+      "japanese": "",
+      "english": "国家の安全に係る素養",
+      "context": "增强全民反间谍安全防范意识和国家安全素养",
+      "japanese_context": "",
+      "english_context": "全人民の反スパイ安全防止意識及び国家の安全に係る素養を高めなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 1950,
+      "chinese": "国家的利益",
+      "japanese": "",
+      "english": "国家利益",
+      "context": "不得损害国家的、社会的、集体的利益和其他公民的合法的自由和权利。",
+      "japanese_context": "",
+      "english_context": "国家、社会及び集団の利益並びに他の公民の適法な自由及び権利を損なってはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 2098,
+      "chinese": "境外处理个人信息",
+      "japanese": "",
+      "english": "境外における個人情報取り扱い",
+      "context": "在中华人民共和国境外处理中华人民共和国境内自然人个人信息的活动，有下列情形之一的，也适用本法：",
+      "japanese_context": "",
+      "english_context": "中華人民共和国の境外において、中華人民共和国境内の自然人の個人情報を取り扱う活動が、以下に列挙する状...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2111,
+      "chinese": "处XX年以下有期徒刑",
+      "japanese": "",
+      "english": "3年以下の有期懲役",
+      "context": "数额巨大的，处三年以下有期徒刑或者拘役",
+      "japanese_context": "",
+      "english_context": "数額が非常に大きいときは，3年以下の有期懲役に処し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2112,
+      "chinese": "处XX年以下有期徒刑",
+      "japanese": "",
+      "english": "5年以下の有期懲役に処し",
+      "context": "违反土地管理法规，非法占用耕地改作他用，数量较大，造成耕地大量毁坏的，处五年以下有期徒刑或者拘役，并处或者单处罚金。",
+      "japanese_context": "",
+      "english_context": "土地管理法規の規定に違反して,耕地，林地その他の農用地を不法に占用し又は転用し,その量が比較的多く大...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2113,
+      "chinese": "处XX年以下有期徒刑",
+      "japanese": "",
+      "english": "3年以下の有期懲役に処し",
+      "context": "处三年以下有期徒刑、拘役或者管制，并处或者单处罚金；",
+      "japanese_context": "",
+      "english_context": "3年以下の有期懲役，拘役又は管制に処し，罰金を併科し又は単科する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2114,
+      "chinese": "处XX年以下有期徒刑、拘役或者管制",
+      "japanese": "",
+      "english": "3年以下の有期懲役,拘役又は管制に処し",
+      "context": "数量较大的，处三年以下有期徒刑、拘役或者管制，并处或者单处罚金。",
+      "japanese_context": "",
+      "english_context": "その数が比較的多いときは,3年以下の有期懲役,拘役又は管制に処し，罰金を併科し又は単科する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2115,
+      "chinese": "处XX年以下有期徒刑、拘役或者管制",
+      "japanese": "",
+      "english": "5年以下の有期懲役,拘役又は管制に処し",
+      "context": "有下列情形之一的，处五年以下有期徒刑、拘役或者管制，并处罚金：",
+      "japanese_context": "",
+      "english_context": "次に掲げるいずれかの事情がある者は,5年以下の有期懲役,拘役又は管制に処し,罰金を併科する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2116,
+      "chinese": "处XX年以下有期徒刑、拘役或者管制，并处罚金",
+      "japanese": "",
+      "english": "第XX年以下有期懲役、拘役又は管制に処す、罰金併科",
+      "context": "处三年以下有期徒刑、拘役或者管制，并处罚金",
+      "japanese_context": "",
+      "english_context": "3年以下の有期懲役,拘役又は管制に処し，罰金を併科する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2117,
+      "chinese": "处XX年以下有期徒刑或者拘役",
+      "japanese": "",
+      "english": "第XX年以下有期懲役又は拘役に処す",
+      "context": "生产不符合卫生标准的化妆品，或者销售明知是不符合卫生标准的化妆品，造成严重后果的，处三年以下有期徒刑或者拘役，并处或者单处销售金额百分之五十以上二倍以下罚金。",
+      "japanese_context": "",
+      "english_context": "衛生標準に達していない化粧品を生産し，又は衛生標準に達していない化粧品であることを知りながらこれを販...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2160,
+      "chinese": "外国人住宿登记",
+      "japanese": "",
+      "english": "外国人宿泊登記",
+      "context": "旅馆应当按照旅馆业治安管理的有关规定为其办理住宿登记",
+      "japanese_context": "",
+      "english_context": "旅館は、旅館業治安管理に関する規定に従って宿泊登記を行なう",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 2172,
+      "chinese": "外国司法机构",
+      "japanese": "",
+      "english": "外国司法機関",
+      "context": "外国司法或者执法机构关于提供数据的请求",
+      "japanese_context": "",
+      "english_context": "外国の司法または法律執行機関からのデータの提供に関する請求",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "数据安全法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2194,
+      "chinese": "多边投资促进合作机制",
+      "japanese": "",
+      "english": "マルチラテラル投資促進合作枠組",
+      "context": "国家与其他国家和地区、国际组织建立多边、双边投资促进合作机制",
+      "japanese_context": "",
+      "english_context": "中国はその他の国・地域、国際組織とマルチラテラルまたはバイラテラルの投資促進合作の枠組を構築し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "外商投资法 (ForeignInvestmentLaw, 2019)",
+      "severity": "low"
+    },
+    {
+      "index": 2233,
+      "chinese": "女",
+      "japanese": "",
+      "english": "女",
+      "context": "女不得早于二十周岁",
+      "japanese_context": "",
+      "english_context": "女は満20歳より",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2241,
+      "chinese": "妊娠",
+      "japanese": "",
+      "english": "懐胎",
+      "context": "怀孕期间",
+      "japanese_context": "",
+      "english_context": "懐胎期間中",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2255,
+      "chinese": "姓氏",
+      "japanese": "",
+      "english": "氏",
+      "context": "养子女可以随养父或者养母的姓氏",
+      "japanese_context": "",
+      "english_context": "養子は養父又は養母の氏を称することができ",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2294,
+      "chinese": "子女",
+      "japanese": "",
+      "english": "子",
+      "context": "无子女的收养人可以收养两名子女；有子女的收养人只能收养一名子女。",
+      "japanese_context": "",
+      "english_context": "子のない養親は2人の子と養子縁組をすることができる。子のある養親は1人としか養子縁組をすることができ...",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2480,
+      "chinese": "寄存物",
+      "japanese": "",
+      "english": "寄託物",
+      "context": "不提取仓储物的，保管人可以催告其在合理期限内提取；",
+      "japanese_context": "",
+      "english_context": "寄託者又は倉荷証券の所持人が寄託物を引き取らないときは、",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2591,
+      "chinese": "市场占有率",
+      "japanese": "",
+      "english": "市場占有率",
+      "context": "该经营者在相关市场的市场份额，以及相关市场的竞争状况；",
+      "japanese_context": "",
+      "english_context": "当該事業者の関連市場における市場占有率、及び関連市場の競争状況。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反垄断法 (CompetitionLaw, 2022)",
+      "severity": "low"
+    },
+    {
+      "index": 2601,
+      "chinese": "市级海警局",
+      "japanese": "",
+      "english": "市級海警局",
+      "context": "由省级海警局领导，在沿海省、自治区下辖市和直辖市下辖区设立的海警局",
+      "japanese_context": "",
+      "english_context": "省級海警局が主導し、沿岸部、自治区、直轄市に設立された海警局を指す",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2634,
+      "chinese": "年龄差",
+      "japanese": "",
+      "english": "年齢差",
+      "context": "收养人与被收养人的年龄应当相差四十周岁以上。",
+      "japanese_context": "",
+      "english_context": "養親と養子の年齢差は40歳以上なければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2664,
+      "chinese": "庇护",
+      "japanese": "",
+      "english": "庇護",
+      "context": "国家机关工作人员包庇黑社会性质的组织",
+      "japanese_context": "",
+      "english_context": "国家機関公務員が黒社会的な組織を庇護し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2698,
+      "chinese": "延长停留期限",
+      "japanese": "",
+      "english": "滞在期限の延長",
+      "context": "需要延长签证停留期限的",
+      "japanese_context": "",
+      "english_context": "査証の滞在期限を延⻑する必要がある場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 2714,
+      "chinese": "建设工程",
+      "japanese": "",
+      "english": "建築工事",
+      "context": "承包人可以与发包人协议将该工程折价，也可以请求人民法院将该工程依法拍卖。",
+      "japanese_context": "",
+      "english_context": "請負人は発注者と協議して、その工事を換金することができ、また、人民法院に申し立て、その工事を法に基づ...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2829,
+      "chinese": "总则",
+      "japanese": "",
+      "english": "総則",
+      "context": "总 则",
+      "japanese_context": "",
+      "english_context": "総則",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "劳动合同法 (LaborLaw, 2007)",
+      "severity": "low"
+    },
+    {
+      "index": 2835,
+      "chinese": "总纲",
+      "japanese": "",
+      "english": "総則",
+      "context": "总 纲",
+      "japanese_context": "",
+      "english_context": "総則",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 2838,
+      "chinese": "恢复监护人资格",
+      "japanese": "",
+      "english": "後見人資格回復",
+      "context": "经其申请，人民法院可以在尊重被监护人真实意愿的前提下，视情况恢复其监护人资格。",
+      "japanese_context": "",
+      "english_context": "その申請により、人民法院は被後見人の真実の希望を尊重することを前提に、実情を踏まえてその後見人の資格...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2857,
+      "chinese": "意见征求",
+      "japanese": "",
+      "english": "意見募集",
+      "context": "应当按照便捷有效的原则采取多种方式征求意见",
+      "japanese_context": "",
+      "english_context": "利便性、有効性の重視を原則とし、さまざまな方式を用いて意見を募集",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "标准化法 (StandardizationLaw, 2017)",
+      "severity": "low"
+    },
+    {
+      "index": 2915,
+      "chinese": "扶养义务",
+      "japanese": "",
+      "english": "扶養義務",
+      "context": "有负担能力的兄、姐，对于父母已经死亡或者父母无力抚养的未成年弟、妹，有扶养的义务。",
+      "japanese_context": "",
+      "english_context": "負担能力のある兄及び姉は、父母が死亡し、又は父母に扶養能力のない場合、未成年の弟妹に対して扶養の義務...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2917,
+      "chinese": "扶养家属",
+      "japanese": "",
+      "english": "扶養家族",
+      "context": "应当对犯罪分子个人及其扶养的家属保留必需的生活费用。",
+      "japanese_context": "",
+      "english_context": "犯罪者本人及びその扶養家族に,必要な生活費を保留しなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 2939,
+      "chinese": "承揽标的",
+      "japanese": "",
+      "english": "請負目的",
+      "context": "承揽合同的内容一般包括承揽的标的、数量、质量、报酬，承揽方式，材料的提供，履行期限，验收标准和方法等条款。",
+      "japanese_context": "",
+      "english_context": "請負契約の内容は、一般的に、請負の目的、数量、品質、報酬、請負方式、材料の提供、履行期限、検収の基準...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2942,
+      "chinese": "承诺内容",
+      "japanese": "",
+      "english": "承諾内容",
+      "context": "承诺的内容应当与要约的内容一致",
+      "japanese_context": "",
+      "english_context": "承諾の内容は、申込みの内容と一致しなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 2962,
+      "chinese": "技术合同",
+      "japanese": "",
+      "english": "技術契約",
+      "context": "",
+      "japanese_context": "",
+      "english_context": "",
+      "flags": [
+        "empty_contexts"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3005,
+      "chinese": "抑制和打击报复",
+      "japanese": "",
+      "english": "抑圧攻撃報復",
+      "context": "任何个人和组织不得压制和打击报复",
+      "japanese_context": "",
+      "english_context": "いかなる個人及び組織も、抑圧及び攻撃報復してはならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 3024,
+      "chinese": "投资领域",
+      "japanese": "",
+      "english": "投資を制限する旨が規定されている分野",
+      "context": "外商投资准入负面清单规定限制投资的领域，外国投资者进行投资应当符合负面清单规定的条件。",
+      "japanese_context": "",
+      "english_context": "外商投資参入ネガティブリストで投資を制限する旨が規定されている分野について、外国投資者が行う投資は、...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "外商投资法 (ForeignInvestmentLaw, 2019)",
+      "severity": "low"
+    },
+    {
+      "index": 3034,
+      "chinese": "抚养权",
+      "japanese": "",
+      "english": "扶養権",
+      "context": "夫妻双方平等享有对未成年子女抚养、教育和保护的权利",
+      "japanese_context": "",
+      "english_context": "夫婦双方は、未成年の子に対し扶養、教育及び保護をする権利を平等に有し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3056,
+      "chinese": "报告国务院批准、公布",
+      "japanese": "",
+      "english": "国務院に提出して許可公布する",
+      "context": "报国务院批准、公布",
+      "japanese_context": "",
+      "english_context": "国務院に提出して許可、公布する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "非物质文化遗产法 (CulturalHeritageLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 3075,
+      "chinese": "押收",
+      "japanese": "",
+      "english": "押収",
+      "context": "海警机构对依法扣押、扣留的涉案财物，应当妥善保管。",
+      "japanese_context": "",
+      "english_context": "海警機構は法律に従って押収、差し押さえた事件に関与する財産を適切に保管し。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3132,
+      "chinese": "招标投标活动",
+      "japanese": "",
+      "english": "入札",
+      "context": "建设工程的招标投标活动，应当依照有关法律的规定公开、公平、公正进行。",
+      "japanese_context": "",
+      "english_context": "建築工事の入札は、関係法律の規定に従って公開、公平かつ公正に行われなければならない。",
+      "flags": [
+        "inconsistent_translation_length"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3164,
+      "chinese": "损失赔偿",
+      "japanese": "",
+      "english": "損失賠償",
+      "context": "并有权请求赔偿损失。",
+      "japanese_context": "",
+      "english_context": "かつ、損失の賠償を請求する権利を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3175,
+      "chinese": "损害赔偿",
+      "japanese": "",
+      "english": "損害に対する賠償",
+      "context": "请求行为人赔偿",
+      "japanese_context": "",
+      "english_context": "行為者に対し、損害に対する賠償を請求する権利を有する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3181,
+      "chinese": "损害赔偿额",
+      "japanese": "",
+      "english": "損害賠償額",
+      "context": "因违约产生的损失赔偿额的计算方法",
+      "japanese_context": "",
+      "english_context": "違約により生じる損害賠償額の計算方法",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3195,
+      "chinese": "探望权利",
+      "japanese": "",
+      "english": "訪問権",
+      "context": "不直接抚养子女的父或者母，有探望子女的权利。",
+      "japanese_context": "",
+      "english_context": "子を監護しない父又は母は、子を訪問する権利を有し、",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3203,
+      "chinese": "推广与应用",
+      "japanese": "",
+      "english": "普及及び応用",
+      "context": "无",
+      "japanese_context": "",
+      "english_context": "无",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "可再生能源法 (EnvironmentalLaw, 2009)",
+      "severity": "low"
+    },
+    {
+      "index": 3233,
+      "chinese": "摘取器官",
+      "japanese": "",
+      "english": "臓器を摘出",
+      "context": "未经本人同意摘取其器官，或者摘取不满十八周岁的人的器官，或者强迫、欺骗他人捐献器官的，依照本法第234条、第232条的规定定罪处罚。",
+      "japanese_context": "",
+      "english_context": "本人の同意を得ずにその臓器を摘出し,18歳未満の者の臓器を摘出し,又は脅迫若しくは詐欺を用いて他人に...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 3237,
+      "chinese": "撤回同意",
+      "japanese": "",
+      "english": "同意を撤回",
+      "context": "个人有权撤回其同意",
+      "japanese_context": "",
+      "english_context": "個人はその同意を撤回する権利を有する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3239,
+      "chinese": "撤回申请",
+      "japanese": "",
+      "english": "申請撤回",
+      "context": "可以向婚姻登记机关撤回离婚登记申请",
+      "japanese_context": "",
+      "english_context": "婚姻登記機関に対して離婚登記の申請の撤回をすることができる",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3254,
+      "chinese": "撤销监护人资格",
+      "japanese": "",
+      "english": "後見人資格取消",
+      "context": "人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施。",
+      "japanese_context": "",
+      "english_context": "人民法院は、関係する個人又は組織の申立てにより、後見人の資格を取り消し、必要に応じて臨時後見人を手配...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3275,
+      "chinese": "支付期限",
+      "japanese": "",
+      "english": "支払期限",
+      "context": "对支付报酬的期限没有约定或者约定不明确",
+      "japanese_context": "",
+      "english_context": "報酬の支払期限について約定がなく、又は約定が不明確であり",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3305,
+      "chinese": "放弃专利申请权",
+      "japanese": "",
+      "english": "特許申請権放棄",
+      "context": "合作开发的当事人一方声明放弃其共有的专利申请权的，除当事人另有约定外，可以由另一方单独申请或者由其他各方共同申请。",
+      "japanese_context": "",
+      "english_context": "共同開発の当事者の一人がその共有する特許申請権を放棄する旨を宣言したときは、当事者に特段の約定がある...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3328,
+      "chinese": "政治权利的剥夺",
+      "japanese": "",
+      "english": "政治的権利剝奪",
+      "context": "剥夺政治权利",
+      "japanese_context": "",
+      "english_context": "政治的権利の剝奪に処し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 3361,
+      "chinese": "教育权",
+      "japanese": "",
+      "english": "教育権",
+      "context": "夫妻双方平等享有对未成年子女抚养、教育和保护的权利",
+      "japanese_context": "",
+      "english_context": "夫婦双方は、未成年の子に対し扶養、教育及び保護をする権利を平等に有し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3362,
+      "chinese": "教育权",
+      "japanese": "",
+      "english": "教育の権利",
+      "context": "父母有教育、保护未成年子女的权利和义务。",
+      "japanese_context": "",
+      "english_context": "父母は、未成年の子の教育及び保護をする権利及び義務を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3400,
+      "chinese": "数据提供请求",
+      "japanese": "",
+      "english": "データ提供に関する請求",
+      "context": "处理外国司法或者执法机构关于提供数据的请求",
+      "japanese_context": "",
+      "english_context": "外国の司法または法律執行機関からのデータの提供に関する請求を処理する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "数据安全法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3401,
+      "chinese": "数据流动",
+      "japanese": "",
+      "english": "データ流通",
+      "context": "保障数据依法有序自由流动",
+      "japanese_context": "",
+      "english_context": "データが法律に従って秩序よく自由に流通することを保障し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "数据安全法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3472,
+      "chinese": "无效的婚姻",
+      "japanese": "",
+      "english": "無効又は取消しとされた婚姻",
+      "context": "无效的或者被撤销的婚姻自始没有法律约束力",
+      "japanese_context": "",
+      "english_context": "無効又は取消しとされた婚姻は、初めから法的拘束力がなく",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3489,
+      "chinese": "时效",
+      "japanese": "",
+      "english": "時効",
+      "context": "无",
+      "japanese_context": "",
+      "english_context": "無",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 3507,
+      "chinese": "是正",
+      "japanese": "",
+      "english": "是正",
+      "context": "由国家安全机关责令改正",
+      "japanese_context": "",
+      "english_context": "国家安全機関が是正を命じ",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 3516,
+      "chinese": "暂停服务",
+      "japanese": "",
+      "english": "サービス一時中止",
+      "context": "实施警示、暂停或者终止服务等措施",
+      "japanese_context": "",
+      "english_context": "警告、サービスの一時中止又は終了等の措置を講じる場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "电子商务法 (ECommerceLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 3571,
+      "chinese": "有利的解释",
+      "japanese": "",
+      "english": "有利解釈",
+      "context": "应当作出有利于肖像权人的解释。",
+      "japanese_context": "",
+      "english_context": "肖像権者に有利な解釈をしなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3641,
+      "chinese": "本法第XX条",
+      "japanese": "",
+      "english": "本法第XX条",
+      "context": "适用本法第137条的规定",
+      "japanese_context": "",
+      "english_context": "本法第137条の規定を適用する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3642,
+      "chinese": "本章第XX节",
+      "japanese": "",
+      "english": "本章第XX節",
+      "context": "适用本章第一节的有关规定",
+      "japanese_context": "",
+      "english_context": "本章第1節の関係規定を適用する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3668,
+      "chinese": "权利及义务",
+      "japanese": "",
+      "english": "権利及び義務",
+      "context": "法人合并的，其权利和义务由合并后的法人享有和承担。",
+      "japanese_context": "",
+      "english_context": "法人が合併したときは、その(合併前の各法人の)権利及び義務については、合併後の法人が有し、又は負担す...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3678,
+      "chinese": "权利行使",
+      "japanese": "",
+      "english": "権利行使",
+      "context": "个人行使权利的申请受理和处理机制",
+      "japanese_context": "",
+      "english_context": "個人による権利行使の申請",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3683,
+      "chinese": "权利转移",
+      "japanese": "",
+      "english": "権利移転",
+      "context": "其本法第10条第一款第五项至第十七项规定的权利在本法规定的保护期内，依法转移",
+      "japanese_context": "",
+      "english_context": "本法第10条第一項第五号乃至第十七号に定める権利については、本法に定める保護期間内に法により移転する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "著作权法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 3813,
+      "chinese": "死亡宣告",
+      "japanese": "",
+      "english": "死亡宣告",
+      "context": "申请宣告死亡",
+      "japanese_context": "",
+      "english_context": "死亡の宣告を申し立てる",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3896,
+      "chinese": "求偿",
+      "japanese": "",
+      "english": "求償",
+      "context": "有权向交通事故责任人追偿",
+      "japanese_context": "",
+      "english_context": "交通事故責任者に求償する権利を有する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3902,
+      "chinese": "沉默视为意思表示",
+      "japanese": "",
+      "english": "沈黙は意思表示とみなすことができる",
+      "context": "沉默只有在有法律规定、当事人约定或者符合当事人之间的交易习惯时，才可以视为意思表示。",
+      "japanese_context": "",
+      "english_context": "沈黙は、法律の定め、当事者の約定又は当事者間の取引慣習に合致する場合にのみ、意思表示とみなすことがで...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3918,
+      "chinese": "泄露技术秘密",
+      "japanese": "",
+      "english": "技術秘密を漏えいする",
+      "context": "职工未经单位允许，泄露本单位的技术秘密",
+      "japanese_context": "",
+      "english_context": "従業員が所属機関の許可を得ずに自機関の技術秘密を漏えいし",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "科技成果转化促进法 (TechnologyLaw, 2015)",
+      "severity": "low"
+    },
+    {
+      "index": 3919,
+      "chinese": "泄露技术秘密",
+      "japanese": "",
+      "english": "技術秘密をもらし",
+      "context": "泄露本单位的技术秘密",
+      "japanese_context": "",
+      "english_context": "本組織の技術秘密をもらし",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "科技成果转化促进法 (TechnologyLaw, 2015)",
+      "severity": "low"
+    },
+    {
+      "index": 3920,
+      "chinese": "法",
+      "japanese": "",
+      "english": "法",
+      "context": "应当依法另行确定监护人。",
+      "japanese_context": "",
+      "english_context": "法に基づいて別の後見人を確定しなければならない。",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3949,
+      "chinese": "法定后见人",
+      "japanese": "",
+      "english": "法定後見人",
+      "context": "有监护能力的人按顺序担任监护人",
+      "japanese_context": "",
+      "english_context": "後見能力を有する者が順序に従って法定後見人を担当する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3957,
+      "chinese": "法定的义务",
+      "japanese": "",
+      "english": "法定の義務",
+      "context": "没有法定的或者约定的义务，为避免他人利益受损失而进行管理的人，有权请求受益人偿还由此支出的必要费用。",
+      "japanese_context": "",
+      "english_context": "法定又は約定の義務がなく、他人の利益が被害を受けることを避けるために管理を実施した者は、これにより支...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 3971,
+      "chinese": "法律",
+      "japanese": "",
+      "english": "法",
+      "context": "适用代理行为地法律",
+      "japanese_context": "",
+      "english_context": "代理行為地法を適用する",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "涉外民事关系法律适用法 (CivilLaw, 2010)",
+      "severity": "low"
+    },
+    {
+      "index": 3999,
+      "chinese": "法律处理",
+      "japanese": "",
+      "english": "法により処理",
+      "context": "依法处理",
+      "japanese_context": "",
+      "english_context": "法により処理し",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 4016,
+      "chinese": "法律规定",
+      "japanese": "",
+      "english": "関係規定",
+      "context": "根据国家有关规定",
+      "japanese_context": "",
+      "english_context": "国の関係規定に基づき",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 4017,
+      "chinese": "法律规定",
+      "japanese": "",
+      "english": "法規定",
+      "context": "任何单位或者个人有权向标准化行政主管部门、有关行政主管部门举报、投诉违反本法规定的行为。",
+      "japanese_context": "",
+      "english_context": "いかなる組織又は個人も、標準化行政主管部門、関係行政主管部門に対し、本法の規定に違反する行為について...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "标准化法 (StandardizationLaw, 2017)",
+      "severity": "low"
+    },
+    {
+      "index": 4021,
+      "chinese": "法律规定的义务",
+      "japanese": "",
+      "english": "法律に定められた義務",
+      "context": "民事主体行使权利时，应当履行法律规定的和当事人约定的义务。",
+      "japanese_context": "",
+      "english_context": "民事主体が権利を行使するときは、法律に定められた義務及び当事者の約定した義務を履行しなければならない...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4031,
+      "chinese": "法律违犯的疑虑",
+      "japanese": "",
+      "english": "法律違反疑い",
+      "context": "对有违法嫌疑的外国船舶",
+      "japanese_context": "",
+      "english_context": "法律違反の疑いがある外国船舶に対して",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4035,
+      "chinese": "法律适用",
+      "japanese": "",
+      "english": "法律適用",
+      "context": "在适用法律上一律平等。",
+      "japanese_context": "",
+      "english_context": "法律の適用においては一律平等でなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4052,
+      "chinese": "流用公款",
+      "japanese": "",
+      "english": "公金流用",
+      "context": "国家工作人员利用职务上的便利，挪用公款归个人使用，进行非法活动的，",
+      "japanese_context": "",
+      "english_context": "公金を流用して自己のために使用し不法な活動を行ったとき,",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4064,
+      "chinese": "海上执法国际合作机制",
+      "japanese": "",
+      "english": "海上法律執行協力メカニズム",
+      "context": "建立双边、多边海上执法合作机制",
+      "japanese_context": "",
+      "english_context": "二国間、多国間の海上法律執行協力メカニズムを確立",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4122,
+      "chinese": "清偿顺序",
+      "japanese": "",
+      "english": "弁済順位",
+      "context": "拍卖、变卖抵押财产所得的价款依照下列规定清偿",
+      "japanese_context": "",
+      "english_context": "その登記時の前後に従って弁済の順位を確定する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4133,
+      "chinese": "游行自由",
+      "japanese": "",
+      "english": "行進自由",
+      "context": "有言论、出版、集会、结社、游行、示威的自由。",
+      "japanese_context": "",
+      "english_context": "言論、出版、集会、結社、行進及び示威の自由を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 4168,
+      "chinese": "父母",
+      "japanese": "",
+      "english": "親",
+      "context": "失踪人的财产由其配偶、成年子女、父母或者其他愿意担任财产代管人的人代管。",
+      "japanese_context": "",
+      "english_context": "失踪者の財産については、配偶者、成年の子、親又はその他のその財産の管理代行の意思がある者により、管理...",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4186,
+      "chinese": "物权变更",
+      "japanese": "",
+      "english": "物権変更",
+      "context": "物权设立、变更、转让或者消灭的",
+      "japanese_context": "",
+      "english_context": "物権の設定、変更、譲渡及び消滅が生じる場合は",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4188,
+      "chinese": "物权消灭",
+      "japanese": "",
+      "english": "物権消滅",
+      "context": "物权设立、变更、转让或者消灭的",
+      "japanese_context": "",
+      "english_context": "物権の設定、変更、譲渡及び消滅が生じる場合は",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4193,
+      "chinese": "物权转让",
+      "japanese": "",
+      "english": "物権譲渡",
+      "context": "物权设立、变更、转让或者消灭的",
+      "japanese_context": "",
+      "english_context": "物権の設定、変更、譲渡及び消滅が生じる場合は",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4199,
+      "chinese": "特别严重后果",
+      "japanese": "",
+      "english": "特に重い結果",
+      "context": "后果特别严重的，处三年以上七年以下有期徒刑。",
+      "japanese_context": "",
+      "english_context": "結果が特に重いときは，3年以上7年以下の有期懲役に処する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4222,
+      "chinese": "犯罪",
+      "japanese": "",
+      "english": "罪",
+      "context": "凡在中华人民共和国领域内犯罪的，除法律有特别规定的以外，都适用本法。",
+      "japanese_context": "",
+      "english_context": "この法律は，法律に特別の規定がある場合を除き,中華人民共和国の領域内において罪を犯したすべての者に適...",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4238,
+      "chinese": "独占许可",
+      "japanese": "",
+      "english": "専用実施権",
+      "context": "不得就该专利给予独占或者排他许可",
+      "japanese_context": "",
+      "english_context": "当該専利について専用又は排他的実施権を付与してはならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "专利法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 4242,
+      "chinese": "环境保护",
+      "japanese": "",
+      "english": "環境保護",
+      "context": "有利于保护环境的产品",
+      "japanese_context": "",
+      "english_context": "環境保護に有利となる製品",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "循环经济促进法 (EnvironmentalLaw, 2008)",
+      "severity": "low"
+    },
+    {
+      "index": 4248,
+      "chinese": "现居所地法律",
+      "japanese": "",
+      "english": "現住所地法",
+      "context": "适用其现在居所地法律。",
+      "japanese_context": "",
+      "english_context": "その現住所地法を適用する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "涉外民事关系法律适用法 (CivilLaw, 2010)",
+      "severity": "low"
+    },
+    {
+      "index": 4257,
+      "chinese": "生产、销售本节第XX条至第XX条所列产品",
+      "japanese": "",
+      "english": "本節第XX条ないし第XX条規定製品生産又は販売者",
+      "context": "生产、销售本节第141条至第148条所列产品，不构成各该条规定的犯罪，但是销售金额在五万元以上的，依照本节第140条的规定定罪处罚。",
+      "japanese_context": "",
+      "english_context": "本節第141条ないし第148条に規定する製品を生産又は販売した者が，各本条に規定する罪に該当しなくて...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4262,
+      "chinese": "生产安全事故",
+      "japanese": "",
+      "english": "事故",
+      "context": "生产安全事故的责任人未依法承担赔偿责任",
+      "japanese_context": "",
+      "english_context": "事故の責任者が、法に従って賠償責任を負えず",
+      "flags": [
+        "inconsistent_translation_length"
+      ],
+      "source_info": "安全生产法 (SafetyLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4281,
+      "chinese": "生态环境保护",
+      "japanese": "",
+      "english": "生態環境保護",
+      "context": "民事主体从事民事活动，应当有利于节约资源、保护生态环境。",
+      "japanese_context": "",
+      "english_context": "民事主体は、民事活動に従事するとき、資源の節約・生態環境の保護に資するようにしなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4285,
+      "chinese": "生活保障",
+      "japanese": "",
+      "english": "生活保障",
+      "context": "退休人员的生活受到国家和社会的保障。",
+      "japanese_context": "",
+      "english_context": "定年退職者の生活は、国家及び社会によって保障される。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 4389,
+      "chinese": "男",
+      "japanese": "",
+      "english": "男",
+      "context": "男不得早于二十二周岁",
+      "japanese_context": "",
+      "english_context": "男は満22歳より",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4455,
+      "chinese": "监管规定",
+      "japanese": "",
+      "english": "監獄規則",
+      "context": "如果认真遵守监规，接受教育改造，确有悔改表现的，",
+      "japanese_context": "",
+      "english_context": "監獄規則を真面目に遵守し,教育及び更生を受け入れ,",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4492,
+      "chinese": "相继承的财产",
+      "japanese": "",
+      "english": "相続した財産",
+      "context": "夫妻一方死亡后另一方再婚的，有权处分所继承的财产，任何组织或者个人不得干涉。",
+      "japanese_context": "",
+      "english_context": "夫婦の一方が死亡した後に他方が再婚した場合は、その相続した財産を処分する権利を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4494,
+      "chinese": "相邻不动产权利人",
+      "japanese": "",
+      "english": "相隣不動産権利者",
+      "context": "不动产权利人因用水、排水、通行、铺设管线等利用相邻不动产的，应当尽量避免对相邻的不动产权利人造成损害。",
+      "japanese_context": "",
+      "english_context": "不動産の権利者は、用水、排水、通行、配管の敷設等のために隣接する不動産を利用するときは、その相隣の不...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4498,
+      "chinese": "省",
+      "japanese": "",
+      "english": "省",
+      "context": "全国分为省、自治区、直辖市；",
+      "japanese_context": "",
+      "english_context": "全国を省、自治区及び直轄市に分ける。",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 4502,
+      "chinese": "省级海警局",
+      "japanese": "",
+      "english": "省級海警局",
+      "context": "直接由中国海警局领导，在沿海省、自治区、直辖市设立的海警局",
+      "japanese_context": "",
+      "english_context": "中国海警局が直接主導し、沿岸部、自治区、直轄市に設立された海警局を指す",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4506,
+      "chinese": "真实的意思",
+      "japanese": "",
+      "english": "真実意思表示",
+      "context": "遗嘱必须表示遗嘱人的真实意思，受欺诈、胁迫所立的遗嘱无效。",
+      "japanese_context": "",
+      "english_context": "遺言は、遺言者の真実の意思表示でなければならず、詐欺又は強迫によりさせられた遺言は、無効とする。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4549,
+      "chinese": "示威自由",
+      "japanese": "",
+      "english": "示威自由",
+      "context": "有言论、出版、集会、结社、游行、示威的自由。",
+      "japanese_context": "",
+      "english_context": "言論、出版、集会、結社、行進及び示威の自由を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 4622,
+      "chinese": "社会的利益",
+      "japanese": "",
+      "english": "社会利益",
+      "context": "不得损害国家的、社会的、集体的利益和其他公民的合法的自由和权利。",
+      "japanese_context": "",
+      "english_context": "国家、社会及び集団の利益並びに他の公民の適法な自由及び権利を損なってはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 4638,
+      "chinese": "社团法人资格",
+      "japanese": "",
+      "english": "社団法人資格",
+      "context": "中华全国总工会、地方总工会、产业工会具有社会团体法人资格。",
+      "japanese_context": "",
+      "english_context": "中華全国総工会、地方総工会、産業工会は社団法人の資格を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "工会法 (LaborLaw, 2001)",
+      "severity": "low"
+    },
+    {
+      "index": 4666,
+      "chinese": "私利",
+      "japanese": "",
+      "english": "私利",
+      "context": "国有公司、企业、事业单位的工作人员，徇私舞弊，犯前两款罪的，",
+      "japanese_context": "",
+      "english_context": "国有の会社，企業又は事業部門の職員が,私利を図るために汚職し，",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4716,
+      "chinese": "科学技术交流",
+      "japanese": "",
+      "english": "科学技術の分野で国際的な提携と交流",
+      "context": "科学技术合作与交流",
+      "japanese_context": "",
+      "english_context": "科学技術の分野で国際的な提携と交流を行うよう奨励する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "科学技术进步法 (TechnologyLaw, 2007)",
+      "severity": "low"
+    },
+    {
+      "index": 4759,
+      "chinese": "科学知识",
+      "japanese": "",
+      "english": "科学知識",
+      "context": "普及科学和技术知识",
+      "japanese_context": "",
+      "english_context": "科学知識及び技術知識を普及させ",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 4780,
+      "chinese": "科技成果转化所获得的收入",
+      "japanese": "",
+      "english": "科学技術成果転化によって取得する収入",
+      "context": "转化科技成果所获得的收入全部留归本单位",
+      "japanese_context": "",
+      "english_context": "科学技術成果の転化によって取得する収入は、すべて自機関に属する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "科技成果转化促进法 (TechnologyLaw, 2015)",
+      "severity": "low"
+    },
+    {
+      "index": 4810,
+      "chinese": "税收",
+      "japanese": "",
+      "english": "税",
+      "context": "依照法律、行政法规和国家有关规定办理税收、会计、外汇等事宜。",
+      "japanese_context": "",
+      "english_context": "法律、行政法規および国の関連規定に基づき税、会計、外為等の事務を行うとともに、",
+      "flags": [
+        "too_simple_translation"
+      ],
+      "source_info": "外商投资法 (ForeignInvestmentLaw, 2019)",
+      "severity": "low"
+    },
+    {
+      "index": 4828,
+      "chinese": "竞业限制期限",
+      "japanese": "",
+      "english": "競業制限期限",
+      "context": "竞业限制的范围、地域、期限由用人单位与劳动者约定。",
+      "japanese_context": "",
+      "english_context": "競業制限の範囲、地域、期限は使用者と労働者が約定し、",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "劳动合同法 (LaborLaw, 2007)",
+      "severity": "low"
+    },
+    {
+      "index": 4844,
+      "chinese": "第XX条",
+      "japanese": "",
+      "english": "第XX条",
+      "context": "依照本法第141条的规定处罚",
+      "japanese_context": "",
+      "english_context": "この法律の第141条の規定により処罰する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4845,
+      "chinese": "第XX条第XX款",
+      "japanese": "",
+      "english": "第18条第1項",
+      "context": "有本法第18条第一款规定的情形",
+      "japanese_context": "",
+      "english_context": "本法第18条第1項に規定する状況に該当する場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "个人信息保护法 (DataProtectionLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4846,
+      "chinese": "第XX章",
+      "japanese": "",
+      "english": "第 1 章",
+      "context": "第一章 总则",
+      "japanese_context": "",
+      "english_context": "第 1 章 総則",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "社会保险法 (SocialSecurityLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 4847,
+      "chinese": "第XX章  基本规定",
+      "japanese": "",
+      "english": "第XX章基本規定",
+      "context": "第一章  基本规定",
+      "japanese_context": "",
+      "english_context": "第一章 基本規定",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4848,
+      "chinese": "第XX章  自然人",
+      "japanese": "",
+      "english": "第二章自然人",
+      "context": "第二章  自然人",
+      "japanese_context": "",
+      "english_context": "第二章 自然人",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4849,
+      "chinese": "第XX编  总    则",
+      "japanese": "",
+      "english": "第XX編総則",
+      "context": "第一编  总    则",
+      "japanese_context": "",
+      "english_context": "第一編 総則",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4850,
+      "chinese": "第XX节  个体工商户和农村承包经营户",
+      "japanese": "",
+      "english": "第四節個人工商業者及び農村請負経営業者",
+      "context": "第四节  个体工商户和农村承包经营户",
+      "japanese_context": "",
+      "english_context": "第四節 個人工商業者及び農村請負経営業者",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4851,
+      "chinese": "第XX节  宣告失踪和宣告死亡",
+      "japanese": "",
+      "english": "第三節失踪宣告及び死亡宣告",
+      "context": "第三节  宣告失踪和宣告死亡",
+      "japanese_context": "",
+      "english_context": "第三節 失踪の宣告及び死亡の宣告",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4852,
+      "chinese": "第XX节  民事权利能力和民事行为能力",
+      "japanese": "",
+      "english": "第XX節民事権利能力及び民事行為能力",
+      "context": "第一节  民事权利能力和民事行为能力",
+      "japanese_context": "",
+      "english_context": "第一節 民事権利能力及び民事行為能力",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4853,
+      "chinese": "第XX节  监  护",
+      "japanese": "",
+      "english": "第二節後見",
+      "context": "第二节  监  护",
+      "japanese_context": "",
+      "english_context": "第二節 後見",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4873,
+      "chinese": "签证停留期限",
+      "japanese": "",
+      "english": "査証滞在期限",
+      "context": "外国人所持签证注明的停留期限不超过一百八十日的",
+      "japanese_context": "",
+      "english_context": "外国人が所持する査証に注記された滞在期限が180日を超えない場合",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "出境入境管理法 (ImmigrationLaw, 2012)",
+      "severity": "low"
+    },
+    {
+      "index": 4912,
+      "chinese": "索赔权",
+      "japanese": "",
+      "english": "賠償請求権",
+      "context": "出卖人不履行买卖合同义务的，由承租人行使索赔的权利",
+      "japanese_context": "",
+      "english_context": "賃借人が賠償請求権を行使することを約定することができる",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4918,
+      "chinese": "紧急救援预案",
+      "japanese": "",
+      "english": "緊急対応救援プラン",
+      "context": "操作规程和生产安全事故应急救援预案",
+      "japanese_context": "",
+      "english_context": "操作規則および生産安全事故緊急対応救援プランの制定",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "安全生产法 (SafetyLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 4998,
+      "chinese": "结社自由",
+      "japanese": "",
+      "english": "結社の自由",
+      "context": "有言论、出版、集会、结社、游行、示威的自由。",
+      "japanese_context": "",
+      "english_context": "言論、出版、集会、結社、行進及び示威の自由を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 5016,
+      "chinese": "统计报告",
+      "japanese": "",
+      "english": "統計報告",
+      "context": "各级人民政府劳动行政部门、有关部门和用人单位应当依法对劳动者在劳动过程中发生的伤亡事故和劳动者的职业病状况，进行统计、报告和处理。",
+      "japanese_context": "",
+      "english_context": "県レベル以上の各級⼈民政府労働⾏政部⾨、関係部⾨と雇⽤側の組織は法に依り労働者が労働過程中に発⽣した...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "劳动法 (LaborLaw, 1995)",
+      "severity": "low"
+    },
+    {
+      "index": 5033,
+      "chinese": "统计责任人",
+      "japanese": "",
+      "english": "統計責任者",
+      "context": "并指定统计负责人，依法组织、管理本部门职责范围内的统计工作。",
+      "japanese_context": "",
+      "english_context": "なお且つ統計責任者を指定し、法により当該部門の職責範囲内の統計業務を組織させ。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "统计法 (StatisticsLaw, 2009)",
+      "severity": "low"
+    },
+    {
+      "index": 5053,
+      "chinese": "续聘",
+      "japanese": "",
+      "english": "委任継続",
+      "context": "应当与原物业服务人在合同期限届满前续订物业服务合同",
+      "japanese_context": "",
+      "english_context": "契約の期間の満了前に現建物サービス人と建物サービス契約の更新をしなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5056,
+      "chinese": "维护、保养、检测",
+      "japanese": "",
+      "english": "メンテナンス、整備及び検査測定",
+      "context": "生产经营单位必须对安全设备进行经常性维护、保养，并定期检测，保证正常运转。",
+      "japanese_context": "",
+      "english_context": "生産経営事業者は、必ず安全設備について日常的にメンテナンスおよび整備をし、なおかつ、定期的に検査測定...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "安全生产法 (SafetyLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5063,
+      "chinese": "缓刑",
+      "japanese": "",
+      "english": "刑執行猶予",
+      "context": "",
+      "japanese_context": "",
+      "english_context": "",
+      "flags": [
+        "empty_contexts"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 5104,
+      "chinese": "聋啞者",
+      "japanese": "",
+      "english": "聾啞者",
+      "context": "又聋又哑的人或者盲人犯罪",
+      "japanese_context": "",
+      "english_context": "聾啞者又は盲人が罪を犯したときは",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 5143,
+      "chinese": "职权逸脱",
+      "japanese": "",
+      "english": "職権逸脱",
+      "context": "国家安全机关及其工作人员超越职权、滥用职权和其他违法行为",
+      "japanese_context": "",
+      "english_context": "国家安全機関及びその職員による職権逸脱、職権濫用及びその他の違法行為について",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 5152,
+      "chinese": "聚众打砸抢",
+      "japanese": "",
+      "english": "多衆集合して殴打破壊または奪取を行う",
+      "context": "聚众“打砸抢”，致人伤残、死亡的，依照本法第二百三十四条、第232条的规定定罪处罚。",
+      "japanese_context": "",
+      "english_context": "多衆集合して殴打，破壊又は奪取を行い，人に傷害を負わせてその身体機能を喪失させ,又は人を死亡させた者...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 5153,
+      "chinese": "聚众扰乱公共场所秩序",
+      "japanese": "",
+      "english": "多衆集合して公共の場所の秩序を乱す",
+      "context": "聚众扰乱车站、码头、民用航空站、商场、公园、影剧院、展览会、运动场或者其他公共场所秩序",
+      "japanese_context": "",
+      "english_context": "多衆集合して駅,埠頭，民間空港,デパート，公園,映画館，劇場，展覧場,運動場若しくはその他の公共の場...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 5160,
+      "chinese": "肖像权",
+      "japanese": "",
+      "english": "肖像権",
+      "context": "无",
+      "japanese_context": "",
+      "english_context": "无",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5212,
+      "chinese": "自然人",
+      "japanese": "",
+      "english": "自然人",
+      "context": "自 然 人",
+      "japanese_context": "",
+      "english_context": "自然人",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5241,
+      "chinese": "船舶",
+      "japanese": "",
+      "english": "船舶",
+      "context": "各类排水或者非排水的船、艇、筏、水上飞行器、潜水器等移动式装置",
+      "japanese_context": "",
+      "english_context": "各種排水或いは非排水船、ボート、いかだ、水上飛行機、潜水艇等の移動式装置を指す",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5256,
+      "chinese": "节能技术",
+      "japanese": "",
+      "english": "省エネルギー技術",
+      "context": "采用节能、节水、节地、节材的技术工艺。",
+      "japanese_context": "",
+      "english_context": "省エネルギー、節水、土地節約及び材料節約の技術工芸。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "循环经济促进法 (EnvironmentalLaw, 2008)",
+      "severity": "low"
+    },
+    {
+      "index": 5284,
+      "chinese": "著作权者",
+      "japanese": "",
+      "english": "著作権者",
+      "context": "不得侵犯权利人依法享有的其他权利。",
+      "japanese_context": "",
+      "english_context": "著作権者が法により享受するその他の権利を侵害してはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "著作权法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 5299,
+      "chinese": "虚假商业宣传",
+      "japanese": "",
+      "english": "虚偽の商業宣伝",
+      "context": "经营者不得对其商品的性能、功能、质量等作虚假或者引人误解的商业宣传",
+      "japanese_context": "",
+      "english_context": "事業者は、その商品の性能、機能、品質等を偽り、又は関連公衆に誤解を生じさせる商業宣伝を行い",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反不正当竞争法 (CompetitionLaw, 2019)",
+      "severity": "low"
+    },
+    {
+      "index": 5301,
+      "chinese": "虚假宣传",
+      "japanese": "",
+      "english": "虚偽又は誤解を招くような宣伝",
+      "context": "不得作虚假或者引人误解的宣传。",
+      "japanese_context": "",
+      "english_context": "虚偽又は誤解を招くような宣伝をしてはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "种子法 (AgriculturalLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5346,
+      "chinese": "行政复议",
+      "japanese": "",
+      "english": "行政復議",
+      "context": "外商投资企业或者其投资者认为行政机关及其工作人员的行政行为侵犯其合法权益的，可以通过外商投资企业投诉工作机制申请协调解决。",
+      "japanese_context": "",
+      "english_context": "外商投資企業は法に従い商会、協会を設立し、参加することができる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "外商投资法 (ForeignInvestmentLaw, 2019)",
+      "severity": "low"
+    },
+    {
+      "index": 5352,
+      "chinese": "行政强制执行",
+      "japanese": "",
+      "english": "行政強制執行",
+      "context": "海警机构应当申请人民法院强制执行",
+      "japanese_context": "",
+      "english_context": "海警機構は強制執行のために人民法院に申請しなければならない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "海警法 (MaritimeLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5370,
+      "chinese": "行政诉讼",
+      "japanese": "",
+      "english": "行政訴訟",
+      "context": "外商投资企业或者其投资者认为行政机关及其工作人员的行政行为侵犯其合法权益的，可以通过外商投资企业投诉工作机制申请协调解决。",
+      "japanese_context": "",
+      "english_context": "外商投資企業は法に従い商会、協会を設立し、参加することができる。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "外商投资法 (ForeignInvestmentLaw, 2019)",
+      "severity": "low"
+    },
+    {
+      "index": 5374,
+      "chinese": "行方不明",
+      "japanese": "",
+      "english": "行方不明",
+      "context": "自然人下落不明的时间自其失去音讯之日起计算。",
+      "japanese_context": "",
+      "english_context": "自然人の行方不明の期間は、その自然人の音信が途絶えた日から起算する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5390,
+      "chinese": "补正",
+      "japanese": "",
+      "english": "補正",
+      "context": "或者对其申请进行修改；无正当理由逾期不答复的，该申请即被视为撤回。",
+      "japanese_context": "",
+      "english_context": "あるいはその出願を補正するよう要求しなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "专利法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 5474,
+      "chinese": "解除收养关系",
+      "japanese": "",
+      "english": "養子縁組の解消<解除>",
+      "context": "收养人不履行抚养义务，有虐待、遗弃等侵害未成年养子女合法权益行为的，送养人有权要求解除养父母与养子女间的收养关系。",
+      "japanese_context": "",
+      "english_context": "養親が扶養義務を履行せず、又は虐待、遺棄等、未成年の養子の合法的権益を侵害する行為があったときは、養...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5481,
+      "chinese": "言论自由",
+      "japanese": "",
+      "english": "言論の自由",
+      "context": "中华人民共和国公民有言论、出版、集会、结社、游行、示威的自由。",
+      "japanese_context": "",
+      "english_context": "中華人民共和国公民は、言論、出版、集会、結社、行進及び示威の自由を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 5527,
+      "chinese": "证据保全",
+      "japanese": "",
+      "english": "証拠保全",
+      "context": "可以在起诉前依法向人民法院申请保全证据",
+      "japanese_context": "",
+      "english_context": "人民法院に証拠保全を請求することができる",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "著作权法 (IntellectualPropertyLaw, 2020)",
+      "severity": "low"
+    },
+    {
+      "index": 5540,
+      "chinese": "诉讼时效",
+      "japanese": "",
+      "english": "訴訟時効",
+      "context": "无",
+      "japanese_context": "",
+      "english_context": "無",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5574,
+      "chinese": "请求支付",
+      "japanese": "",
+      "english": "支払を請求",
+      "context": "当事人一方未支付价款、报酬、租金、利息，或者不履行其他金钱债务的，对方可以请求其支付。",
+      "japanese_context": "",
+      "english_context": "当事者の一方が代金、報酬、賃料若しくは利息を支払わず、又はその他の金銭債務を履行しないときは、相手方...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5619,
+      "chinese": "财产没收",
+      "japanese": "",
+      "english": "財産没収",
+      "context": "并处罚金或者没收财产",
+      "japanese_context": "",
+      "english_context": "罰金又は財産の没収を併科する",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 5641,
+      "chinese": "责任追究",
+      "japanese": "",
+      "english": "責任追及",
+      "context": "并有权要求追究直接负责的主管人员和有关责任人员的责任。",
+      "japanese_context": "",
+      "english_context": "且つ直接的な責任をもつ主管スタッフと関連責任者への責任追及を要求する権利がある。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "工会法 (LaborLaw, 2001)",
+      "severity": "low"
+    },
+    {
+      "index": 5647,
+      "chinese": "质入",
+      "japanese": "",
+      "english": "質入れ",
+      "context": "法律、行政法规禁止转让的动产不得出质。",
+      "japanese_context": "",
+      "english_context": "法律又は行政法規により譲渡が禁止される動産は、質入れしてはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5653,
+      "chinese": "质权设置者",
+      "japanese": "",
+      "english": "質権設定者",
+      "context": "出质人不得转让或者许可他人使用，但是出质人与质权人协商同意的除外。",
+      "japanese_context": "",
+      "english_context": "知的財産権を構成する財産権を質入れした後は、質権設定者は、これを譲渡し、又は他人に使用の許可をしては...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5689,
+      "chinese": "资源开发",
+      "japanese": "",
+      "english": "資源の開発",
+      "context": "国家在民族自治地方开发资源、建设企业的时候，应当照顾民族自治地方的利益。",
+      "japanese_context": "",
+      "english_context": "国家は、民族自治地域で資源の開発及び企業の建設を行う場合は、民族自治地域の利益に配慮を加える。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 5695,
+      "chinese": "资源节约",
+      "japanese": "",
+      "english": "資源の節約",
+      "context": "民事主体从事民事活动，应当有利于节约资源、保护生态环境。",
+      "japanese_context": "",
+      "english_context": "民事主体は、民事活動に従事するとき、資源の節約・生態環境の保護に資するようにしなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5786,
+      "chinese": "过料",
+      "japanese": "",
+      "english": "過料",
+      "context": "处二千元以上二万元以下罚款：",
+      "japanese_context": "",
+      "english_context": "2千元以上2万元以下の過料を科する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "种子法 (AgriculturalLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5805,
+      "chinese": "返还义务",
+      "japanese": "",
+      "english": "返還義務",
+      "context": "不承担返还该利益的义务",
+      "japanese_context": "",
+      "english_context": "その利益を返還する義務を負わない",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 5932,
+      "chinese": "逃避缴纳税款",
+      "japanese": "",
+      "english": "脱税",
+      "context": "逃避缴纳税款数额较大",
+      "japanese_context": "",
+      "english_context": "脫稅額が比較的大きく",
+      "flags": [
+        "inconsistent_translation_length"
+      ],
+      "source_info": "刑法 (CriminalLaw, 2011)",
+      "severity": "low"
+    },
+    {
+      "index": 5962,
+      "chinese": "造成毁损",
+      "japanese": "",
+      "english": "毀損された",
+      "context": "造成不动产或者动产毁损的，权利人可以依法请求修理、重作、更换或者恢复原状。",
+      "japanese_context": "",
+      "english_context": "不動産又は動産が毀損されたときは、権利者は法に基づき、その修理、再製作、交換又は原状回復を請求するこ...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 6019,
+      "chinese": "部长负责制",
+      "japanese": "",
+      "english": "部長責任制",
+      "context": "国务院实行总理负责制。各部、各委员会实行部长、主任负责制。",
+      "japanese_context": "",
+      "english_context": "国務院は、総理責任制を実施する。部及び委員会は、部長責任制及び主任責任制を実施する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 6103,
+      "chinese": "附则",
+      "japanese": "",
+      "english": "附則",
+      "context": "附 则",
+      "japanese_context": "",
+      "english_context": "附 則",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "可再生能源法 (EnvironmentalLaw, 2009)",
+      "severity": "low"
+    },
+    {
+      "index": 6104,
+      "chinese": "附则",
+      "japanese": "",
+      "english": "付則",
+      "context": "第八章 附 则",
+      "japanese_context": "",
+      "english_context": "第八章付則",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "科学技术进步法 (TechnologyLaw, 2007)",
+      "severity": "low"
+    },
+    {
+      "index": 6119,
+      "chinese": "降低工资、福利等待遇",
+      "japanese": "",
+      "english": "賃金及び福利等待遇低下",
+      "context": "不得因从业人员在前款紧急情况下停止作业而降低其工资、福利等待遇。",
+      "japanese_context": "",
+      "english_context": "賃金および福利等の待遇を低下、または当該人員と締結した労働契約を解除してはならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "安全生产法 (SafetyLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 6127,
+      "chinese": "限制性价格政策",
+      "japanese": "",
+      "english": "制限性価格政策",
+      "context": "实行限制性的价格政策。",
+      "japanese_context": "",
+      "english_context": "制限性の価格政策を実行しなければならない。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "循环经济促进法 (EnvironmentalLaw, 2008)",
+      "severity": "low"
+    },
+    {
+      "index": 6157,
+      "chinese": "集会自由",
+      "japanese": "",
+      "english": "集会の自由",
+      "context": "有言论、出版、集会、结社、游行、示威的自由。",
+      "japanese_context": "",
+      "english_context": "言論、出版、集会、結社、行進及び示威の自由を有する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "宪法 (ConstitutionalLaw, 2018)",
+      "severity": "low"
+    },
+    {
+      "index": 6250,
+      "chinese": "非法销售",
+      "japanese": "",
+      "english": "不法に販売",
+      "context": "任何个人和组织都不得非法生产、销售、持有、使用间谍活动特殊需要的专用间谍器材。",
+      "japanese_context": "",
+      "english_context": "いかなる個人及び組織も、スパイ活動の特殊ニーズに係る専用スパイ器材を不法に生産、販売、所持及び使用し...",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "反间谍法 (NationalSecurityLaw, 2023)",
+      "severity": "low"
+    },
+    {
+      "index": 6273,
+      "chinese": "音信",
+      "japanese": "",
+      "english": "音信",
+      "context": "自然人下落不明的时间自其失去音讯之日起计算。",
+      "japanese_context": "",
+      "english_context": "自然人の行方不明の期間は、その自然人の音信が途絶えた日から起算する。",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    },
+    {
+      "index": 6328,
+      "chinese": "（XX年XX月XX日第XX届全国人民代表大会第XX次会议通过）",
+      "japanese": "",
+      "english": "（第XX期全国人民代表大会第XX回会議で可決）",
+      "context": "（2020年5月28日第十三届全国人民代表大会第三次会议通过）",
+      "japanese_context": "",
+      "english_context": "（2020年5月28日に第13期全国人民代表大会第3回会議で可決）",
+      "flags": [
+        "context_mismatch"
+      ],
+      "source_info": "民法典 (CivilLaw, 2021)",
+      "severity": "low"
+    }
+  ],
+  "statistics": {
+    "empty_contexts": 2,
+    "mismatched_contexts": 221,
+    "unusual_translations": 14,
+    "suspicious_patterns": 0,
+    "llm_artifacts": 0,
+    "inconsistent_translations": 4
+  }
+}

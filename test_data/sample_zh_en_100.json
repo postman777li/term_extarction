@@ -1,0 +1,825 @@
+{
+  "metadata": {
+    "pair": "zh-en",
+    "total_entries": 100,
+    "domains": [
+      "个人信息保护法",
+      "侵权责任法",
+      "劳动争议调解仲裁法",
+      "数据安全法",
+      "科学技术进步法"
+    ],
+    "seed": 42,
+    "sample_from": 412,
+    "source_files": [
+      "中华人民共和国个人信息保护法(2021).json",
+      "中华人民共和国科学技术进步法(2007).json",
+      "中华人民共和国数据安全法(2021).json",
+      "中华人民共和国劳动争议调解仲裁法(2008).json",
+      "中华人民共和国侵权责任法(2010).json"
+    ],
+    "created_at": "2025-10-07T19:07:05.448525"
+  },
+  "entries": [
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 23,
+      "zh": "被侵权人死亡的，其近亲属有权请求侵权人承担侵权责任。被侵权人为单位，该单位分立、合并的，承继权利的单位有权请求侵权人承担侵权责任。被侵权人死亡的，支付被侵权人医疗费、丧葬费等合理费用的人有权请求侵权人赔偿费用，但侵权人已支付该费用的除外。",
+      "en": "Where a tort causes the death to the victim, the close relative of the victim shall be entitled to require the tortfeasor to assume the tort liability. Where the victim of a tort, which is an entity, is split or merged, the entity succeeding to the rights of the victim shall be entitled to require the tortfeasor to assume the tort liability. Where a tort causes the death to the victim, those who have paid the medical treatment expenses, funeral service fees and other reasonable costs and expenses for the victim shall be entitled to require the tortfeasor to compensate them for such costs and expenses, except that the tortfeasor has already paid such costs and expenses."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 58,
+      "zh": "个人有权要求个人信息处理者对其个人信息处理规则进行解释说明。",
+      "en": "An individuals has the right to request a personal information processor to interpret the personal information processing rules developed by the latter."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 13,
+      "zh": "个人信息处理者应当对其个人信息处理活动负责，并采取必要措施保障所处理的个人信息的安全。",
+      "en": "Personal information processors shall be responsible for their personal information processing activities and take necessary measures to ensure the security of the personal information they process."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 75,
+      "zh": "环境污染责任",
+      "en": "Liability for Environmental Pollution"
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 53,
+      "zh": "利用财政性资金设立的科学技术研究开发机构，应当建立有利于科学技术资源共享的机制，促进科学技术资源的有效利用。",
+      "en": "Scientific research and technological development institutions established with government funds shall set up a mechanism conducive to sharing of scientific and technological resources in order to facilitate effective use of such resources."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 38,
+      "zh": "国家鼓励企业开展下列活动：(一)设立内部科学技术研究开发机构；(二)同其他企业或者科学技术研究开发机构、高等学校联合建立科学技术研究开发机构，或者以委托等方式开展科学技术研究开发；(三)培养、吸引和使用科学技术人员；(四)同科学技术研究开发机构、高等学校、职业院校或者培训机构联合培养专业技术人才和高技能人才，吸引高等学校毕业生到企业工作；(五)依法设立博士后工作站；(六)结合技术创新和职工技能培训，开展科学技术普及活动，设立向公众开放的普及科学技术的场馆或者设施。",
+      "en": "The State shall encourage enterprises to do the following: (1) setting up internal scientific research and technological development institutions; (2) establishing scientific research and technological development institutions together with other enterprises or with scientific research and technological development institutions or institutions of higher education, or entrusting institutions with such research and development, or by other means; (3) training, recruiting, or employing scientists and technicians; (4) jointing efforts with scientific research and technological development institutions, institutions of higher education, occupational colleges and schools or training centers in providing training to people so that they become specialized technicians or highly skilled persons, and recruiting graduates of institutions of higher education to work in the enterprises; (5) setting up post-doctoral working stations according to law; and (6) conducting popularization of science and technology in combination with technological innovation and training in skills among workers, and setting up centers or providing facilities for popularizing science and technology and keeping them open to the general public."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 27,
+      "zh": "国家鼓励根据国家的产业政策和技术政策引进国外先进技术、装备。利用财政性资金和国有资本引进重大技术、装备的，应当进行技术消化、吸收和再创新。",
+      "en": "The State shall encourage the introduction of advanced technologies and equipment from other countries in accordance with the industrial and technological policies of the State. Key technologies and equipment introduced with government funds or State-owned capital shall be digested, absorbed and recreated."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 72,
+      "zh": "国家网信部门负责统筹协调个人信息保护工作和相关监督管理工作。国务院有关部门依照本法和有关法律、行政法规的规定，在各自职责范围内负责个人信息保护和监督管理工作。县级以上地方人民政府有关部门的个人信息保护和监督管理职责，按照国家有关规定确定。前两款规定的部门统称为履行个人信息保护职责的部门。",
+      "en": "The national cyberspace department shall be responsible for the overall planning and coordination of personal information protection and related supervision and administration. The relevant departments of the State Council shall, in accordance with this Law and other relevant laws and administrative regulations, be responsible for personal information protection and related supervision and administration within the scope of their respective duties. The duties of personal information protection and related supervision and administration of the relevant departments of the local people's governments at or above the county level shall be determined in accordance with the relevant provisions of the state. The departments provided in the preceding two paragraphs are collectively referred to as the departments with personal information protection duties."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 73,
+      "zh": "医疗机构及其医务人员不得违反诊疗规范实施不必要的检查。",
+      "en": "A medical institution and its medical staff shall not conduct unnecessary examinations in violation of the procedures and standards for diagnosis and treatment."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 53,
+      "zh": "个人在个人信息处理活动中的权利",
+      "en": "Individuals' Rights in Personal Information Processing Activities"
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 42,
+      "zh": "个人之间形成劳务关系，提供劳务一方因劳务造成他人损害的，由接受劳务一方承担侵权责任。提供劳务一方因劳务自己受到损害的，根据双方各自的过错承担相应的责任。",
+      "en": "Where, in a labor relationship formed between individuals, the party providing labor services causes any harm to another person as the result of the labor services, the party receiving labor services shall assume the tort liability. If the party providing labor services causes any harm to himself as the result of the labor services, both parties shall assume corresponding liabilities according to their respective faults."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 104,
+      "zh": "因林木折断造成他人损害，林木的所有人或者管理人不能证明自己没有过错的，应当承担侵权责任。",
+      "en": "Where any harm is caused to another person by a broken tree, the owner or manager of the tree shall assume the tort liability if it cannot prove that he is not at fault."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 40,
+      "zh": "开庭和裁决",
+      "en": "Hearing and Award"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 45,
+      "zh": "法律、法规授权的具有管理公共事务职能的组织为履行法定职责处理个人信息，适用本法关于国家机关处理个人信息的规定。",
+      "en": "Where organizations authorized by laws or regulations with the function of administering public affairs process personal information in order to fulfill their statutory duties, the provisions herein on the processing of personal information by state organs shall apply."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 63,
+      "zh": "事业单位实行聘用制的工作人员与本单位发生劳动争议的，依照本法执行；法律、行政法规或者国务院另有规定的，依照其规定。",
+      "en": "Where a staff member of a public institution, in which the system of appointment is practiced, is involved in a labor dispute with the institution, this Law shall be applicable; if laws and administrative regulations or the regulations of the State Council provide otherwise, the said provisions there shall prevail."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 43,
+      "zh": "公安机关、国家安全机关因依法维护国家安全或者侦查犯罪的需要调取数据，应当按照国家有关规定，经过严格的批准手续，依法进行，有关组织、个人应当予以配合。",
+      "en": "Where a public security organ or national security organ needs to obtain data for the sake of national security or for investigating crimes in accordance with the law, strict approval formalities shall be completed in accordance with the relevant provisions of the state and data be obtained in accordance with the law, and the relevant organizations and individuals shall cooperate."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 17,
+      "zh": "个人信息处理规则",
+      "en": "Personal Information Processing Rules"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 16,
+      "zh": "国家积极参与个人信息保护国际规则的制定，促进个人信息保护方面的国际交流与合作，推动与其他国家、地区、国际组织之间的个人信息保护规则、标准等互认。",
+      "en": "The state will actively engage in the development of international rules on personal information protection, promote the international exchanges and cooperation in personal information protection, and encourage the mutual recognition of personal information protection rules and standards, among others, with other countries, regions, and international organizations."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 48,
+      "zh": "个人信息处理者向中华人民共和国境外提供个人信息的，应当向个人告知境外接收方的名称或者姓名、联系方式、处理目的、处理方式、个人信息的种类以及个人向境外接收方行使本法规定权利的方式和程序等事项，并取得个人的单独同意。",
+      "en": "Where a personal information processor provides personal information for any party outside the territory of the People's Republic of China, the processor shall inform the individuals of the overseas recipient's name and contact information, the purposes and means of processing, the categories of personal information to be processed, as well as the methods and procedures for the individuals to exercise their rights as provided in this Law over the overseas recipient, etc., and shall obtain individual's separate consent."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 24,
+      "zh": "国家遵循科学技术活动服务国家目标与鼓励自由探索相结合的原则，超前部署和发展基础研究、前沿技术研究和社会公益性技术研究，支持基础研究、前沿技术研究和社会公益性技术研究持续、稳定发展。科学技术研究开发机构、高等学校、企业事业组织和公民有权依法自主选择课题，从事基础研究、前沿技术研究和社会公益性技术研究。",
+      "en": "The State shall abide by the principle of combining service rendered by scientific and technological activities to national goals with encouragement of free explorations, make far-sighted arrangements, and develop basic research, research of frontier technologies and technological research for public welfare and support sustained and stable development of the same. Scientific research and technological development institutions, institutions of higher education, enterprises and other institutions as well as citizens shall, in accordance with law, have the right to independently select subjects for basic research, research of frontier technologies and technological research for public welfare."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 32,
+      "zh": "国家培育和发展技术市场，鼓励创办从事技术评估、技术经纪等活动的中介服务机构，引导建立社会化、专业化和网络化的技术交易服务体系，推动科学技术成果的推广和应用。技术交易活动应当遵循自愿、平等、互利有偿和诚实信用的原则。",
+      "en": "The State shall cultivate and develop a technology market, encourage people to establish intermediary agencies for such activities as technological assessment and brokerage, and shall give guidance to the establishment of a commercialized, specialized and networking service system for technological transactions, in order to promote the popularization and application of scientific and technological advances. Technological transactions shall be conducted in adherence to the principles of voluntariness, equality, mutual benefit with compensation, honesty and credibility."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 19,
+      "zh": "调解劳动争议，应当充分听取双方当事人对事实和理由的陈述，耐心疏导，帮助其达成协议。",
+      "en": "When mediating labor disputes, the mediator shall pay full heed to the facts and reasons stated by both parties, persuade them with patience and help them reach an agreement."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 4,
+      "zh": "总 则",
+      "en": "General Provisions"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 14,
+      "zh": "任何组织、个人不得非法收集、使用、加工、传输他人个人信息，不得非法买卖、提供或者公开他人个人信息；不得从事危害国家安全、公共利益的个人信息处理活动。",
+      "en": "No organization or individual shall illegally collect, use, process, or transmit the personal information of other persons, or illegally trade, provide or disclose the personal information of other persons, or engage in personal information processing activities that endanger national security or harm public interests."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 48,
+      "zh": "当事人在仲裁过程中有权进行质证和辩论。质证和辩论终结时，首席仲裁员或者独任仲裁员应当征询当事人的最后意见。",
+      "en": "In the course of arbitration, the parties shall have the right to examination and cross-examination and to debate. Upon conclusion of the examinations and cross-examinations and the debates, the chief arbitrator or the sole arbitrator shall solicit the final opinions of the parties."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 14,
+      "zh": "国务院领导全国科学技术进步工作，制定科学技术发展规划，确定国家科学技术重大项目、与科学技术密切相关的重大项目，保障科学技术进步与经济建设和社会发展相协调。地方各级人民政府应当采取有效措施，推进科学技术进步。",
+      "en": "The State Council shall lead the nationwide work for progress of science and technology, formulate plans for scientific and technological development and determine the major scientific and technological projects of the country and other major projects closely related to science and technology, in order to guarantee balance between scientific and technological progress and economic and social development. Local people's governments at various levels shall adopt effective measures to promote progress of science and technology."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 62,
+      "zh": "机动车驾驶人发生交通事故后逃逸，该机动车参加强制保险的，由保险公司在机动车强制保险责任限额范围内予以赔偿；机动车不明或者该机动车未参加强制保险，需要支付被侵权人人身伤亡的抢救、丧葬等费用的，由道路交通事故社会救助基金垫付。道路交通事故社会救助基金垫付后，其管理机构有权向交通事故责任人追偿。",
+      "en": "Where the driver of a motor vehicle flees after a traffic accident occurs to the motor vehicle, if the motor vehicle is covered by the mandatory insurance, the insurance company shall make compensation within the liability limit of the mandatory motor vehicle insurance; or if the motor vehicle cannot be identified or is not covered by the mandatory insurance, and the expenses for the death of or personal injury to the victim, such as rescue and funeral fees, need to be paid, the advances shall be made out of the Social Assistance Fund for Road Traffic Accidents. After advances are made out of the Social Assistance Fund for Road Traffic Accidents, the governing body of the fund shall be entitled to be reimbursed by the person liable for the traffic accident."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 28,
+      "zh": "因防止、制止他人民事权益被侵害而使自己受到损害的，由侵权人承担责任。侵权人逃逸或者无力承担责任，被侵权人请求补偿的，受益人应当给予适当补偿。",
+      "en": "Where one sustains any harm as the result of preventing or stopping the infringement upon the civil right or interest of another person, the tortfeasor shall be liable for the harm. If the tortfeasor flees or is unable to assume the liability and the victim of the tort requires compensation, the beneficiary shall properly make compensation."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 55,
+      "zh": "明知产品存在缺陷仍然生产、销售，造成他人死亡或者健康严重损害的，被侵权人有权请求相应的惩罚性赔偿。",
+      "en": "Where a manufacturer or seller knowing any defect of a product continues to manufacture or sell the product and the defect causes a death or any serious damage to the health of another person, the victim shall be entitled to require the corresponding punitive compensation."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 95,
+      "zh": "遗弃、逃逸的动物在遗弃、逃逸期间造成他人损害的，由原动物饲养人或者管理人承担侵权责任。",
+      "en": "Where an abandoned or fleeing animal causes any harm to another person during the time period of its abandonment or fleeing, the original keeper or manager of the animal shall assume the tort liability."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 41,
+      "zh": "从事数据交易中介服务的机构提供服务，应当要求数据提供方说明数据来源，审核交易双方的身份，并留存审核、交易记录。",
+      "en": "When providing services, data transaction intermediaries shall require data providers to specify the sources of the data, verify the identities of both parties to the transactions, and retain the verification and transaction records."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 25,
+      "zh": "利用财政性资金设立的科学技术基金项目或者科学技术计划项目所形成的发明专利权、计算机软件著作权、集成电路布图设计专有权和植物新品种权，除涉及国家安全、国家利益和重大社会公共利益的外，授权项目承担者依法取得。项目承担者应当依法实施前款规定的知识产权，同时采取保护措施，并就实施和保护情况向项目管理机构提交年度报告；在合理期限内没有实施的，国家可以无偿实施，也可以许可他人有偿实施或者无偿实施。项目承担者依法取得的本条第一款规定的知识产权，国家为了国家安全、国家利益和重大社会公共利益的需要，可以无偿实施，也可以许可他人有偿实施或者无偿实施。项目承担者因实施本条第一款规定的知识产权所产生的利益分配，依照有关法律、行政法规的规定执行；法律、行政法规没有规定的，按照约定执行。",
+      "en": "Patents of invention obtained in projects covered by the scientific and technological fund established with government funds or by scientific and technological plans, copyrights of computer software, patent rights of wiring design of integrated circuits and rights of new plant strains shall, except where national security and interests and vital public interests are involved, be granted to the authorized undertakers of projects according to law. Project undertakers shall, according to law, exercise the intellectual property rights provided for in the preceding paragraph and, at the same time, take protective measures, and shall submit annual reports on such exercise and protection to project administration authorities; if they fail to exercise their rights within the reasonable time limit, the State may do it without compensation, or may permit another person to do it with or without compensation. For the benefit of national security and interests or vital public interests, the intellectual property rights, provided for in the first paragraph of this Article, granted to project undertakers according to law may be exercised by the State without compensation, or the State may permit anther person to do it with or without compensation. The benefits arising from the exercise of the intellectual property rights, provided for in the first paragraph of this Article, shall be distributed among the project undertakers in accordance with the provisions of relevant laws and administrative regulations; and where such provisions are lacking in laws, or administrative regulations, the benefits shall be distributed as agreed upon."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 56,
+      "zh": "违反本法第31条规定，向境外提供重要数据的，由有关主管部门责令改正，给予警告，可以并处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；情节严重的，处一百万元以上一千万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处十万元以上一百万元以下罚款。",
+      "en": "Whoever, in violation of the provisions of Article 31 of this Law, provides important data abroad, shall be ordered to make rectifications and be given a warning by the competent department, and may be concurrently fined not less than RMB 100,000 yuan but not more than RMB 1 million yuan, and the directly liable persons in charge and other directly liable persons may be fined not less than RMB 10,000 yuan but not more than RMB 100,000 yuan. Where the circumstances are serious, the violator shall be fined not less than RMB 1 million but not more than RMB 10 million yuan, and may also be ordered to suspend the relevant business or suspend operations for rectification, or have relevant business permits or the business license revoked, and the directly liable persons in charge and other directly liable persons shall be fined not less than RMB 100,000 yuan but not more than RMB 1 million yuan."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 62,
+      "zh": "附则",
+      "en": "Supplementary Provisions"
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 55,
+      "zh": "科学技术人员",
+      "en": "Scientists and Technicians Personnel"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 4,
+      "zh": "总 则",
+      "en": "General Provisions"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 82,
+      "zh": "处理个人信息侵害个人信息权益造成损害，个人信息处理者不能证明自己没有过错的，应当承担损害赔偿等侵权责任。前款规定的损害赔偿责任按照个人因此受到的损失或者个人信息处理者因此获得的利益确定；个人因此受到的损失和个人信息处理者因此获得的利益难以确定的，根据实际情况确定赔偿数额。",
+      "en": "Where a personal information processor infringes the rights or interests on personal information due to any personal information processing activity and cannot prove that the processor is not at fault, the processor shall assume the liability for damages and other tort liability. The liability for damages prescribed in the preceding paragraph shall be determined based on the losses of individuals incurred thereby and the benefits acquired by the infringing personal information processor; and where it is difficult to determine the aforementioned losses or the benefits, the amount of damages shall be determined based on the actual circumstances."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 53,
+      "zh": "因产品缺陷危及他人人身、财产安全的，被侵权人有权请求生产者、销售者承担排除妨碍、消除危险等侵权责任。",
+      "en": "Where the defect of a product endangers the personal or property safety of another person, the victim shall be entitled to require the manufacturer or seller to assume the tort liabilities by removing the obstruction or eliminating the danger."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 92,
+      "zh": "违反管理规定，未对动物采取安全措施造成他人损害的，动物饲养人或者管理人应当承担侵权责任。",
+      "en": "Where any harm is caused to another person by a failure to take safety measures against an animal in violation of management rules, the keeper or manager of the animal shall assume the tort liability."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 1,
+      "zh": "中华人民共和国数据安全法",
+      "en": "Data Security Law of the People's Republic of China"
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 99,
+      "zh": "建筑物、构筑物或者其他设施及其搁置物、悬挂物发生脱落、坠落造成他人损害，所有人、管理人或者使用人不能证明自己没有过错的，应当承担侵权责任。所有人、管理人或者使用人赔偿后，有其他责任人的，有权向其他责任人追偿。",
+      "en": "Where any building, structure or facility or any thing laid thereon or suspended therefrom falls off or falls down, causing any harm to another person, if the owner, manager or user cannot prove that he is not at fault, he shall assume the tort liability. After making compensation, the owner, manager or user shall be entitled to be reimbursed by other liable persons if any."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 80,
+      "zh": "有本法规定的违法行为的，依照有关法律、行政法规的规定记入信用档案，并予以公示。",
+      "en": "Any violation of the provisions of this Law shall be entered in the relevant credit record and be published in accordance with the provisions of the relevant laws and administrative regulations."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 23,
+      "zh": "国家鼓励金融机构开展知识产权质押业务，鼓励和引导金融机构在信贷等方面支持科学技术应用和高新技术产业发展，鼓励保险机构根据高新技术产业发展的需要开发保险品种。政策性金融机构应当在其业务范围内，为科学技术应用和高新技术产业发展优先提供金融服务。",
+      "en": "The State shall encourage financial institutions to carry out the business of hypothecation of intellectual property rights, encourage and give guidance to such institutions in supporting the application of scientific and technological advances and the development of high and new technology industries by granting loans, etc., and encourage insurance agencies to introduce insurance products in light of the need for development of high and new technology industries. Policy-oriented financial institutions shall, within the scope of their business, give priority to the application of scientific and technological advances and the development of high and new technology industries in offering financial services."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 85,
+      "zh": "涉及国防科学技术的其他有关事项，由国务院、中央军事委员会规定。",
+      "en": "Regulations on other matters related to science and technology of national defense shall be formulated by the State Council and the Central Military Commission."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 98,
+      "zh": "物件损害责任",
+      "en": "Liability for Harm Caused by Object"
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 89,
+      "zh": "承担高度危险责任，法律规定赔偿限额的，依照其规定。",
+      "en": "Where any legal provision prescribes a limit of compensation for liability for an ultrahazardous activity, such a provision shall apply."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 21,
+      "zh": "国家支持开发利用数据提升公共服务的智能化水平。提供智能化公共服务，应当充分考虑老年人、残疾人的需求，避免对老年人、残疾人的日常生活造成障碍。",
+      "en": "Article 15 The state supports development and utilization of data to render public services smarter. In providing smarter public services, the needs of the elderly and the disabled shall be taken into full account to avoid posing obstacles to their daily lives."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 50,
+      "zh": "中华人民共和国主管机关根据有关法律和中华人民共和国缔结或者参加的国际条约、协定，或者按照平等互惠原则，处理外国司法或者执法机构关于提供存储于境内个人信息的请求。非经中华人民共和国主管机关批准，个人信息处理者不得向外国司法或者执法机构提供存储于中华人民共和国境内的个人信息。",
+      "en": "The competent authorities of the People's Republic of China shall handle foreign judicial or law enforcement authorities' requests for personal information stored within China in accordance with relevant laws and the international treaties and agreements concluded or acceded to by the People's Republic of China, or under the principle of equality and reciprocity. Without the approval of the competent authorities of the People's Republic of China, no organization or individual shall provide data stored in the territory of the People's Republic of China for any foreign judicial or law enforcement authority."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 10,
+      "zh": "中央国家安全领导机构负责国家数据安全工作的决策和议事协调，研究制定、指导实施国家数据安全战略和有关重大方针政策，统筹协调国家数据安全的重大事项和重要工作，建立国家数据安全工作协调机制。",
+      "en": "Article 5 The central leading authority for national security shall be responsible for the decision-making, deliberation and coordination of the national data security work; researching, formulating, and guiding the implementation of the national data security strategy and related major guidelines and policies; coordinating major matters and important work in respect of national data security; and establishing a coordination mechanism for national data security."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 3,
+      "zh": "中华人民共和国数据安全法\n(2021 年 6 月 10 日第十三届全国人民代表大会常务委员会第二十九次会议通过) 目录",
+      "en": "Data Security Law of the People's Republic of China\n(Adopted at the 29th Meeting of the Standing Committee of the Thirteenth National People's Congress on June 10, 2021)"
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 5,
+      "zh": "为保护民事主体的合法权益，明确侵权责任，预防并制裁侵权行为，促进社会和谐稳定，制定本法。",
+      "en": "In order to protect the legitimate rights and interests of parties in civil law relationships, clarify the tort liability, prevent and punish tortious conduct, and promote the social harmony and stability, this Law is formulated."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 48,
+      "zh": "国家统筹规划科学技术研究开发机构的布局，建立和完善科学技术研究开发体系。",
+      "en": "The State shall make overall plans for the geographical distribution of scientific research and technological development institutions, and establish and improve the system for scientific research and technological development."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 23,
+      "zh": "个人信息处理者在处理个人信息前，应当以显著方式、清晰易懂的语言真实、准确、完整地向个人告知下列事项：（一）个人信息处理者的名称或者姓名和联系方式；（二）个人信息的处理目的、处理方式，处理的个人信息种类、保存期限；（三）个人行使本法规定权利的方式和程序；（四）法律、行政法规规定应当告知的其他事项。前款规定事项发生变更的，应当将变更部分告知个人。个人信息处理者通过制定个人信息处理规则的方式告知第一款规定事项的，处理规则应当公开，并且便于查阅和保存。",
+      "en": "A personal information processor shall, before processing personal information, truthfully, accurately and fully inform an individual of the following matters in a easy-to-notice manner and in clear and easy-to-understand language: (1) the name and contact information of the personal information processor; (2) the purposes and means of personal information processing, and the categories and storage periods of the personal information to be processed; (3) the methods and procedures for the individual to exercise his rights as provided in this Law; and (4) other matters that the individual should be notified of as provided by laws and administrative regulations. Where any matter as set forth in the preceding paragraph changes, the individual shall be informed of the change. Where the personal information processor informs an individual of the matters specified in the first paragraph by formulating personal information processing rules, the processing rules shall be made public and be easy to consult and save."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 62,
+      "zh": "违反本法规定，给他人造成损害的，依法承担民事责任。违反本法规定，构成违反治安管理行为的，依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。",
+      "en": "Whoever, in violation of this Law, causes damages to others shall bear civil liability in accordance with the law. Where a violation of the provisions of this Law constitutes a violation of public security administration, a public security administrative penalty shall be given in accordance with the law. Where a crime is constituted, criminal responsibility shall be investigated in accordance with the law."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 35,
+      "zh": "申请和受理",
+      "en": "Application and Acceptance"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 64,
+      "zh": "本法第3条第二款规定的中华人民共和国境外的个人信息处理者，应当在中华人民共和国境内设立专门机构或者指定代表，负责处理个人信息保护相关事务，并将有关机构的名称或者代表的姓名、联系方式等报送履行个人信息保护职责的部门。",
+      "en": "Personal information processors outside the territory of the People's Republic of China as specified in the second paragraph of Article 3 of this Law shall set up specialized agencies or designate representatives within the territory of the People's Republic of China to be responsible for handling personal information protection related matters, and shall submit the names, contact information, and other information of the agencies and representatives to the departments with personal information protection duties."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 20,
+      "zh": "国家实施大数据战略，推进数据基础设施建设，鼓励和支持数据在各行业、各领域的创新应用。省级以上人民政府应当将数字经济发展纳入本级国民经济和社会发展规划，并根据需要制定数字经济发展规划。",
+      "en": "Article 14 The state shall implement the big data strategy, advance the construction of data infrastructure, and encourage and support the innovative application of data in all industries and fields. People's governments at or above the provincial level shall incorporate the development of digital economy into their national economic and social development plans, and formulate development plans for the digital economy as needed."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 41,
+      "zh": "国家机关处理个人信息的活动，适用本法；本节有特别规定的，适用本节规定。",
+      "en": "This Law shall apply to the processing of personal information by state organs; where there are special provisions in this Section, the provisions of this Section shall prevail."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 43,
+      "zh": "仲裁员有下列情形之一，应当回避，当事人也有权以口头或者书面方式提出回避申请：（一）是本案当事人或者当事人、代理人的近亲属的；（二）与本案有利害关系的；（三）与本案当事人、代理人有其他关系，可能影响公正裁决的；（四）私自会见当事人、代理人，或者接受当事人、代理人的请客送礼的。劳动争议仲裁委员会对回避申请应当及时作出决定，并以口头或者书面方式通知当事人。",
+      "en": "An arbitrator shall withdraw, and the parties also have the right to apply orally or in writing for his withdrawal, under one of the following circumstances: (1) He is a party to the case in question or a close relative of a party or its agent; (2) He has an interest in the case; (3) He has other relations with a party to the case or its agent, which may affect impartial award; or (4) He meets with a party or its agent without authorization or accepts invitation to dinners or gifts therefrom. The labor-dispute arbitration commission shall, in a timely manner, make a decision on the application for withdrawal and notify the parties of the decision orally or in writing."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 63,
+      "zh": "科学技术人员应当弘扬科学精神，遵守学术规范，恪守职业道德，诚实守信；不得在科学技术活动中弄虚作假，不得参加、支持迷信活动。",
+      "en": "Scientists and technicians shall carry forward scientific spirits, observe academic norms, abide by professional ethics, and be honest and trustworthy; and they shall not practice fraud in scientific and technological activities, or participate in or support superstition."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 17,
+      "zh": "二人以上分别实施侵权行为造成同一损害，能够确定责任大小的，各自承担相应的责任；难以确定责任大小的，平均承担赔偿责任。",
+      "en": "Where two or more persons commit torts respectively, causing the same harm, if the seriousness of liability of each tortfeasor can be determined, the tortfeasors shall assume corresponding liabilities respectively; or if the seriousness of liability of each tortfeasor is hard to be determined, the tortfeasors shall evenly assume the compensatory liability."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 12,
+      "zh": "行为人损害他人民事权益，不论行为人有无过错，法律规定应当承担侵权责任的，依照其规定。",
+      "en": "One who shall assume the tort liability for infringing upon a civil right or interest of another person, whether at fault or not, as provided for by law, shall be subject to such legal provisions."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 12,
+      "zh": "国家保护个人、组织与数据有关的权益，鼓励数据依法合理有效利用，保障数据依法有序自由流动，促进以数据为关键要素的数字经济发展。",
+      "en": "Article 7 The state shall protect the data-related rights and interests of individuals and organizations, encourage the lawful, reasonable, and effective use of data, ensure free flow of data in an orderly manner and in accordance with the law, and promote the development of a digital economy with data as the key factor."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 56,
+      "zh": "裁决书应当载明仲裁请求、争议事实、裁决理由、裁决结果和裁决日期。裁决书由仲裁员签名，加盖劳动争议仲裁委员会印章。对裁决持不同意见的仲裁员，可以签名，也可以不签名。",
+      "en": "In the award shall clearly be stated the arbitration claim, the facts under dispute, the reasons for award, the results of award and the date of award. The award shall be signed by the arbitrators and sealed by the labor-dispute arbitration commission. The arbitrators holding differing opinions on the award may choose to sign or not to sign it."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 11,
+      "zh": "国家制定和实施知识产权战略，建立和完善知识产权制度，营造尊重知识产权的社会环境，依法保护知识产权，激励自主创新。企业事业组织和科学技术人员应当增强知识产权意识，增强自主创新能力，提高运用、保护和管理知识产权的能力。",
+      "en": "The State shall draw up and carry out the strategy for intellectual property rights, establish and improve the system of intellectual property rights, create the social environment in which intellectual property rights are respected, and protect intellectual property rights according to law, in order to stimulate independent innovation. Enterprises, and institutions, and scientists and technicians shall enhance their awareness of the importance of intellectual property rights, increase their ability to innovate independently, and enlarge their capability to exercise, protect and manage intellectual property rights."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 36,
+      "zh": "处理敏感个人信息应当取得个人的单独同意；法律、行政法规规定处理敏感个人信息应当取得书面同意的，从其规定。",
+      "en": "For the processing of sensitive personal information, individual's separate consent shall be obtained. Where other laws or administrative regulations provide that written consent shall be obtained for the processing of sensitive personal information, such provisions shall prevail."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 24,
+      "zh": "个人信息处理者处理个人信息，有法律、行政法规规定应当保密或者不需要告知的情形的，可以不向个人告知前条第一款规定的事项。紧急情况下为保护自然人的生命健康和财产安全无法及时向个人告知的，个人信息处理者应当在紧急情况消除后及时告知。",
+      "en": "When processing personal information, personal information processors are permitted not to inform individuals of the matters specified in the first paragraph of the preceding article where laws or administrative regulations require confidentiality or provide no requirement for such notification. Where it is impossible to notify individuals in a timely manner in a bid to protect natural persons' life, health and property safety in case of emergency, the personal information processors shall notify them without delay after the emergency is removed."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 34,
+      "zh": "损害是因第三人造成的，第三人应当承担侵权责任。",
+      "en": "Where any harm is caused by a third party, the third party shall assume the tort liability."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 29,
+      "zh": "国务院可以根据需要批准建立国家高新技术产业开发区，并对国家高新技术产业开发区的建设、发展给予引导和扶持，使其形成特色和优势，发挥集聚效应。",
+      "en": "The State Council may, in light of need, grant approval for establishment of national high and new technology industrial development zones, and give guidance and assistance to construction and development of such zones so as to endow them with their special characteristics and advantages and give play to the effect of concentrated efforts."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 61,
+      "zh": "青年科学技术人员、少数民族科学技术人员、女性科学技术人员等在竞聘专业技术职务、参与科学技术评价、承担科学技术研究开发项目、接受继续教育等方面享有平等权利。发现、培养和使用青年科学技术人员的情况，应当作为评价科学技术进步工作的重要内容。",
+      "en": "Young scientists and technicians, scientists and technicians from among ethnic groups and female scientists and technicians, among others, shall enjoy equal rights in competition for specialized technical posts, and participation in scientific and technological appraisal, undertaking of scientific research and technological development projects, receiving continued education, etc. Finding, training and employing young scientists and technicians constitute an important part of appraisal of progress of science and technology."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 50,
+      "zh": "因销售者的过错使产品存在缺陷，造成他人损害的，销售者应当承担侵权责任。销售者不能指明缺陷产品的生产者也不能指明缺陷产品的供货者的，销售者应当承担侵权责任。",
+      "en": "Where a product with any defect caused by the fault of the seller causes any harm to another person, the seller shall assume the tort liability. Where a seller can neither specify the manufacturer of a defective product nor specify the supplier of the defective product, the seller shall assume the tort liability."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 87,
+      "zh": "非法占有高度危险物造成他人损害的，由非法占有人承担侵权责任。所有人、管理人不能证明对防止他人非法占有尽到高度注意义务的，与非法占有人承担连带责任。",
+      "en": "Where any harm to another person is caused by the illegal possession of ultrahazardous materials, the illegal possessor shall assume the tort liability. If the owner and the managing person cannot prove that it has fulfilled its duty of a high degree of care in preventing others from illegal possession, they shall be liable jointly and severally with the illegal possessor."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 52,
+      "zh": "任何国家或者地区在个人信息保护方面对中华人民共和国采取歧视性的禁止、限制或者其他类似措施的，中华人民共和国可以根据实际情况对该国家或者地区对等采取措施。",
+      "en": "Where any country or region adopts any prohibitive, restrictive or other similar discriminatory measures against the People's Republic of China in terms of personal information protection, the People's Republic of China may take countermeasures against the aforesaid country or region based on actual situations."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 61,
+      "zh": "盗窃、抢劫或者抢夺的机动车发生交通事故造成损害的，由盗窃人、抢劫人或者抢夺人承担赔偿责任。保险公司在机动车强制保险责任限额范围内垫付抢救费用的，有权向交通事故责任人追偿。",
+      "en": "Where a traffic accident occurs to a motor vehicle that has been obtained by theft, robbery or snatch and causes a harm, the thief, robber or snatcher shall assume the compensatory liability. The insurance company that makes advances for rescue expenses within the liability limit of the mandatory motor vehicle insurance shall be entitled to be reimbursed by the person liable for the traffic accident."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 67,
+      "zh": "医务人员在诊疗活动中未尽到与当时的医疗水平相应的诊疗义务，造成患者损害的，医疗机构应当承担赔偿责任。",
+      "en": "Where any medical staff member fails to fulfill the obligations of diagnosis and treatment up to the standard at the time of the diagnosis and treatment and causes any harm to a patient, the medical institution shall assume the compensatory liability."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 59,
+      "zh": "国家机关不履行本法规定的数据安全保护义务的，对直接负责的主管人员和其他直接责任人员依法给予处分。",
+      "en": "Where a state organ fails to perform data security obligations as provided for in this Law, the directly liable persons in charge and other directly liable persons shall be given a sanction in accordance with the law."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 21,
+      "zh": "侵害他人造成人身损害的，应当赔偿医疗费、护理费、交通费等为治疗和康复支出的合理费用，以及因误工减少的收入。造成残疾的，还应当赔偿残疾生活辅助具费和残疾赔偿金。造成死亡的，还应当赔偿丧葬费和死亡赔偿金。",
+      "en": "Where a tort causes any personal injury to another person, the tortfeasor shall compensate the victim for the reasonable costs and expenses for treatment and rehabilitation, such as medical treatment expenses, nursing fees and travel expenses, as well as the lost wages. If the victim suffers any disability, the tortfeasor shall also pay the costs of disability assistance equipment for the living of the victim and the disability indemnity. If it causes the death of the victim, the tortfeasor shall also pay the funeral service fees and the death compensation."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 13,
+      "zh": "开展数据处理活动，应当遵守法律、法规，尊重社会公德和伦理，遵守商业道德和职业道德，诚实守信，履行数据安全保护义务，承担社会责任，不得危害国家安全、公共利益，不得损害个人、组织的合法权益。",
+      "en": "Article 8 Whoever processes data shall observe laws and regulations, respect social morality and ethics, observe business and professional ethics, uphold honesty and trustworthiness, fulfill data security protection obligations, and undertake social responsibilities; and shall not endanger national security and public interests, nor harm the lawful rights and interests of individuals and organizations."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 84,
+      "zh": "违反本法规定，构成违反治安管理行为的，依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。",
+      "en": "Any violation of this Law which constitutes a violation of public security administration shall be subject to public security administration penalty in accordance with the law. If the violation constitutes a crime, the violator shall be held criminally liable in accordance with the law."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 16,
+      "zh": "国家积极开展数据安全治理、数据开发利用等领域的国际交流与合作，参与数据安全相关国际规则和标准的制定，促进数据跨境安全、自由流动。",
+      "en": "Article 11 The state shall actively carry out international exchanges and cooperation in fields such as data security governance and data development and utilization, participate in the formulation of relevant international rules and standards for data security, and promote the safe and free flow of data across borders."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 8,
+      "zh": "本法所称数据，是指任何以电子或者其他方式对信息的记录。数据处理，包括数据的收集、存储、使用、加工、传输、提供、公开等。数据安全，是指通过采取必要措施，确保数据处于有效保护和合法利用的状态，以及具备保障持续安全状态的能力。",
+      "en": "Article 3 For the purpose of this Law, the term \"data\" refers to any record of information in electronic or any other form. \"Data processing\" includes the collection, storage, use, processing, transmission, provision, and disclosure of data, among others. \"Data security\" refers to ensuring that data is effectively protected and lawfully used through adopting necessary measures, and to possessing the capacity to guarantee the continuous security of data."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 20,
+      "zh": "科学研究、技术开发与科学技术应用",
+      "en": "Scientific Research, Technological Development and Application of Science and Technology"
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 49,
+      "zh": "公民、法人或者其他组织有权依法设立科学技术研究开发机构。国外的组织或者个人可以在中国境内依法独立设立科学技术研究开发机构，也可以与中国境内的组织或者个人依法联合设立科学技术研究开发机构。从事基础研究、前沿技术研究、社会公益性技术研究的科学技术研究开发机构，可以利用财政性资金设立。利用财政性资金设立科学技术研究开发机构，应当优化配置，防止重复设置；对重复设置的科学技术研究开发机构，应当予以整合。科学技术研究开发机构、高等学校可以依法设立博士后工作站。科学技术研究开发机构可以依法在国外设立分支机构。",
+      "en": "Citizens, legal persons or other organizations shall have the right to establish scientific research and technological development institutions according to law. Overseas organizations or individuals may independently establish scientific research and technological development institutions within the territory of China according to law, and they may establish such institutions jointly with organizations or individuals within the territory of China according to law. Scientific research and technological development institutions engaged in basic research, in research of frontier technology, or technological research for public welfare may be established with government funds. The establishment of scientific research and technological development institutions with government funds shall be arranged in an optimized manner to avoid redundancy; and redundant scientific research and technological development institutions shall be reorganized. Scientific research and technological development institutions and institutions of higher education may, according to law, set up post-doctoral working stations. Scientific research and technological development institutions may set up their branches abroad according to law."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 37,
+      "zh": "个人信息处理者处理敏感个人信息的，除本法第17条第一款规定的事项外，还应当向个人告知处理敏感个人信息的必要性以及对个人权益的影响；依照本法规定可以不向个人告知的除外。",
+      "en": "In addition to the matters specified in the first paragraph of Article 17 of this Law, a processor processing sensitive personal information shall notify an individual of the necessity of processing his sensitive personal information and the impact it has on his rights and interests, except where such notification is not required in accordance with the provisions of this Law."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 7,
+      "zh": "被侵权人有权请求侵权人承担侵权责任。",
+      "en": "The victim of a tort shall be entitled to require the tortfeasor to assume the tort liability."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 31,
+      "zh": "不承担责任和减轻责任的情形",
+      "en": "Circumstances to Waive Liability and Mitigate Liability"
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 88,
+      "zh": "本法自2021年11月1日起施行。",
+      "en": "This Law shall come into force as of November 1st , 2021."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 34,
+      "zh": "劳动争议仲裁公开进行，但当事人协议不公开进行或者涉及国家秘密、商业秘密和个人隐私的除外。",
+      "en": "The arbitration of labor disputes shall be conducted openly, unless where the parties agree otherwise, or where State secrets, commercial secrets or personal affairs are involved."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 102,
+      "zh": "堆放物倒塌造成他人损害，堆放人不能证明自己没有过错的，应当承担侵权责任。",
+      "en": "Where a pile of objects collapse and cause any harm to another person, the person making the pile shall assume the tort liability if it cannot prove that it has no fault."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 29,
+      "zh": "受害人和行为人对损害的发生都没有过错的，可以根据实际情况，由双方分担损失。",
+      "en": "Where neither the victim nor the actor is at fault for the occurrence of a damage, both of them may share the damage based on the actual situations."
+    },
+    {
+      "law": "数据安全法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 63,
+      "zh": "附则",
+      "en": "Supplementary Provisions"
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 40,
+      "zh": "完全民事行为能力人对自己的行为暂时没有意识或者失去控制造成他人损害有过错的，应当承担侵权责任；没有过错的，根据行为人的经济状况对受害人适当补偿。完全民事行为能力人因醉酒、滥用麻醉药品或者精神药品对自己的行为暂时没有意识或者失去控制造成他人损害的，应当承担侵权责任。",
+      "en": "Where a person with full civil conduct capacity causes any harm to another person as the result of his temporary loss of consciousness or control of his conduct, if he is at fault, he shall assume the tort liability; or if he is not at fault, the victim shall be compensated properly according to the economic condition of the person causing the harm. Where a person with full civil conduct capacity causes any harm to another person as the result of his temporary loss of consciousness or control of his conduct due to alcohol intoxication or abuse of narcotic or psychoactive drug, he shall assume the tort liability."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 51,
+      "zh": "科学技术研究开发机构应当按照章程的规定开展科学技术研究开发活动；不得在科学技术活动中弄虚作假，不得参加、支持迷信活动。利用财政性资金设立的科学技术研究开发机构开展科学技术研究开发活动，应当为国家目标和社会公共利益服务；有条件的，应当向公众开放普及科学技术的场馆或者设施，开展科学技术普及活动。",
+      "en": "scientific researches and technological development institutions shall, in accordance with the provisions of their articles of association, conduct activities of scientific research and technological development; they shall not practice fraud in scientific and technological activities or participate in or support superstition. Scientific research and technological development conducted by scientific research and technological development institutions set up with government funds shall serve to attain the goals of the State and serve public interests; and where conditions permit, the centers or facilities for popularization of science and technology shall be open to the public by way of popularizing science and technology."
+    },
+    {
+      "law": "劳动争议调解仲裁法",
+      "domain": "LaborLaw",
+      "year": 2008,
+      "id": 46,
+      "zh": "申请人收到书面通知，无正当理由拒不到庭或者未经仲裁庭同意中途退庭的，可以视为撤回仲裁申请。被申请人收到书面通知，无正当理由拒不到庭或者未经仲裁庭同意中途退庭的，可以缺席裁决。",
+      "en": "Where the applicant has received the written notification but fails to be present for the hearing without justifiable reasons or, without approval of the arbitral tribunal, withdraws from the hearing before it is over, it may be deemed to withdraw its arbitration application. Where the respondent receives the written notification but fails to be present for the hearing without justifiable reasons or, without approval of the arbitral tribunal, withdraws from the hearing before it is over, an award may be rendered by default."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 76,
+      "zh": "因污染环境造成损害的，污染者应当承担侵权责任。",
+      "en": "Where any harm is caused by environmental pollution, the polluter shall assume the tort liability."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 79,
+      "zh": "违反本法规定，滥用职权，限制、压制科学技术研究开发活动的，对直接负责的主管人员和其他直接责任人员依法给予处分。",
+      "en": "Where an entity, in violation of the provisions of this Law, restricts or suppresses scientific research and technological development, by abusing its power, the leading person directly in charge and the other persons directly responsible shall be given sanctions according to law."
+    },
+    {
+      "law": "个人信息保护法",
+      "domain": "DataProtectionLaw",
+      "year": 2021,
+      "id": 29,
+      "zh": "个人信息处理者向其他个人信息处理者提供其处理的个人信息的，应当向个人告知接收方的名称或者姓名、联系方式、处理目的、处理方式和个人信息的种类，并取得个人的单独同意。接收方应当在上述处理目的、处理方式和个人信息的种类等范围内处理个人信息。接收方变更原先的处理目的、处理方式的，应当依照本法规定重新取得个人同意。",
+      "en": "To provide personal information for any other processor, a personal information processor shall inform the individuals of the recipient's name and contact information, the purposes and means of processing and the categories of personal information to be processed, and shall obtain the individuals' separate consent. The recipient shall process personal information within the scope of the purposes, means, and categories of personal information mentioned above. Any change of the purposes or means of processing by the recipient shall be subject to individual consent in accordance with this Law."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 30,
+      "zh": "对境内公民、法人或者其他组织自主创新的产品、服务或者国家需要重点扶持的产品、服务，在性能、技术等指标能够满足政府采购需求的条件下，政府采购应当购买；首次投放市场的，政府采购应当率先购买。政府采购的产品尚待研究开发的，采购人应当运用招标方式确定科学技术研究开发机构、高等学校或者企业进行研究开发，并予以订购。",
+      "en": "With respect to the products and services created independently by citizens, legal persons or other organizations within the territory, and the products and services that the State needs to offer special support and assistance, provided that they satisfy the requirements of government procurement in terms of their performance and technology indexes, the government shall purchase them for procurement; and where they are put on the market for the first time, the government shall take the lead in purchasing them. Where a product that the government intends to procure is under research and development, the purchaser shall, through bid invitation, decide on the scientific research and technological development institution, the institution of high education or the enterprise for research and development, and shall place orders for the product."
+    },
+    {
+      "law": "侵权责任法",
+      "domain": "TortLaw",
+      "year": 2010,
+      "id": 91,
+      "zh": "饲养的动物造成他人损害的，动物饲养人或者管理人应当承担侵权责任，但能够证明损害是因被侵权人故意或者重大过失造成的，可以不承担或者减轻责任。",
+      "en": "Where a domestic animal causes any harm to another person, the keeper or manager of the animal shall assume the tort liability, but may assume no liability or assume mitigated liability, if it can prove that the harm is caused by the victim intentionally or by the gross negligence of the victim."
+    },
+    {
+      "law": "科学技术进步法",
+      "domain": "TechnologyLaw",
+      "year": 2007,
+      "id": 74,
+      "zh": "国务院科学技术行政部门应当会同国务院有关主管部门，建立科学技术研究基地、科学仪器设备和科学技术文献、科学技术数据、科学技术自然资源、科学技术普及资源等科学技术资源的信息系统，及时向社会公布科学技术资源的分布、使用情况。科学技术资源的管理单位应当向社会公布所管理的科学技术资源的共享使用制度和使用情况，并根据使用制度安排使用；但是，法律、行政法规规定应当保密的，依照其规定。科学技术资源的管理单位不得侵犯科学技术资源使用者的知识产权，并应当按照国家有关规定确定收费标准。管理单位和使用者之间的其他权利义务关系由双方约定。",
+      "en": "Scientific and technological administration department under the State Council shall, together with the relevant departments in charge under the Same, set up a system of information about such scientific and technological resources as scientific and technological research bases, scientific instruments and equipment, scientific and technological documents, data and natural resources, and resources for scientific and technological popularization, and shall make known to the public the distribution and use of scientific and technological resources in a timely manner. Administration units for scientific and technological resources shall make known to the public the system for common use of the scientific and technological resources under their administration as well as how such resources are used, and shall arrange for their use in accordance with the said system; however, where laws or administrative regulations provided that such resources should be kept confidential, the relevant provisions there shall prevail. The administration units for scientific and technological resources shall not infringe upon the intellectual property rights of the users of scientific and technological resources, and shall fix the rates of the fees in accordance with the relevant regulations of the State. The other rights and obligations of the administration units and users shall be agreed upon by both parties."
+    }
+  ]
+}
